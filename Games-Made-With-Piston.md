@@ -3,3 +3,4 @@
 * [rust-snake or "Sea Snake Escape"](https://github.com/bvssvni/rust-snake)
 * [rusty-tetris](https://github.com/bachm/rusty-tetris)
 * [game-of-life](https://github.com/Arcterus/game-of-life)
+* [rust-snake (as in the cell phone game)](https://github.com/Arcterus/rust-snake)
