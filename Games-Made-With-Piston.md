@@ -5,3 +5,5 @@
 * [rusty-tetris](https://github.com/bachm/rusty-tetris)
 * [game-of-life](https://github.com/Arcterus/game-of-life)
 * [rust-snake (as in the cell phone game)](https://github.com/Arcterus/rust-snake)
+* [hematite (a simple Minecraft)](https://github.com/PistonDevelopers/hematite) (under active development)
+* [playform (a Minecraft-*like* game)](https://github.com/bfops/playform) (under active development)
