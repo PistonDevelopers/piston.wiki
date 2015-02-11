@@ -9,3 +9,4 @@
 * [hematite (a simple Minecraft)](https://github.com/PistonDevelopers/hematite) (under active development)
 * [playform (a Minecraft-*like* game)](https://github.com/bfops/playform) (under active development)
 * [rustyhex (3d hex-based roguelike)](https://github.com/dpc/rustyhex) (under somewhat active development)
+* [Sea Birds' Breakfast](https://github.com/bvssvni/ld31)
