@@ -10,3 +10,4 @@
 * [playform (a Minecraft-*like* game)](https://github.com/bfops/playform) (under active development)
 * [rustyhex (3d hex-based roguelike)](https://github.com/dpc/rustyhex) (under somewhat active development)
 * [Sea Birds' Breakfast](https://github.com/bvssvni/ld31)
+* [colonize (a Dwarf Fortress-alike roguelike)](https://github.com/indiv0/colonize) (under somewhat active development)
