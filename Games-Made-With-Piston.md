@@ -1,3 +1,4 @@
+* [snake-piston](https://github.com/xojoc/snake-piston)
 * [rust-2048](https://github.com/Coeuvre/rust-2048)
 * [rust-lightsout](https://github.com/imbaczek/rust-lightsout)
 * [rust-pong](https://github.com/Coeuvre/rust-pong)
