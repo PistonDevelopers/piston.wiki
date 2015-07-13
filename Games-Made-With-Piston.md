@@ -1,3 +1,4 @@
+* [rocket](https://github.com/aochagavia/rocket)
 * [rust-sudoku](https://github.com/xairy/rust-sudoku)
 * [snake-piston](https://github.com/xojoc/snake-piston)
 * [rust-2048](https://github.com/Coeuvre/rust-2048)
