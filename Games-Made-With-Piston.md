@@ -4,6 +4,7 @@
 * [rust-2048](https://github.com/Coeuvre/rust-2048)
 * [rust-lightsout](https://github.com/imbaczek/rust-lightsout)
 * [rust-pong](https://github.com/Coeuvre/rust-pong)
+* [pong-rs](https://github.com/justinsacbibit/pong-rs) (Building on 1.1.0)
 * [rust-snake or "Sea Snake Escape"](https://github.com/bvssvni/rust-snake)
 * [rusty-tetris](https://github.com/bachm/rusty-tetris)
  * [r_tetris](https://github.com/zmoshansky/r_tetris) (Updated/Adapted Version as of Nov 16,2014)
