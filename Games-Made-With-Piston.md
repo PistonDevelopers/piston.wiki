@@ -16,3 +16,4 @@
 * [rustyhex (3d hex-based roguelike)](https://github.com/dpc/rustyhex)
 * [Sea Birds' Breakfast](https://github.com/bvssvni/ld31)
 * [colonize (a Dwarf Fortress-alike roguelike)](https://github.com/indiv0/colonize) (under somewhat active development)
+* [minesweeper-rs] (https://github.com/Vinatorul/minesweeper-rs) (under development, but fully playable)
