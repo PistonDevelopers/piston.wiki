@@ -8,7 +8,7 @@
 * [rust-snake or "Sea Snake Escape"](https://github.com/bvssvni/rust-snake)
 * [rusty-tetris](https://github.com/bachm/rusty-tetris)
 * [r_tetris](https://github.com/zmoshansky/r_tetris) (Updated/Adapted Version as of Nov 16,2014)
-* [rtetris](https://github.com/rjdgtn/rtetris) (Yet another tetris on rust. Building on 1.1.0)
+* [rtetris](https://github.com/rjdgtn/rtetris) (Yet another simlest rust writen tetris. Building on 1.1.0)
 * [tetris-piston](https://github.com/dunnker/tetris-piston) Another Tetris clone
 * [game-of-life](https://github.com/Arcterus/game-of-life)
 * [rust-snake (as in the cell phone game)](https://github.com/Arcterus/rust-snake)
