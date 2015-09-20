@@ -1,7 +1,7 @@
 The Piston project uses these labels in the issue tracker across all projects:
 
 - bug (#fc2929): This issue is or might be a bug. Bugs are relatively rare because Rust catches many classes of bugs at compile time, but there might be logical bugs or some weird things happening when interfacing with unsafe code.
-- discussion (#bfe5bf): This issue needs or wants discussion. Since there are many people working at the Piston project, we try to avoid stepping on each other toes. When you want to work on something but uses an issue to write down things, you can remove the discussion label. If you want people to give some input, then you can add it back.
+- discussion (#bfe5bf): This issue needs or wants discussion. Since there are many people working at the Piston project, we try to avoid stepping on each other toes. When you want to work on something, but uses an issue to write down things for yourself, you can remove the discussion label. If you want people to give some input, then you can add it back.
 - draft (#e11d21): This issue is under planning, and things to do is usually edited in the top comment. Issues that keeps track of other issues for larger task uses this label. It does not always mean that this should be done. Sometimes we do planning and then figure out something else should be done first or perhaps it needs more discussion.
 - easy (#fbca04): This issue does not require lot of thinking to do. It might be a big task, but it should not require heavy mental activity to finish.
 - medium (#eb6420): This issue requires quite a bit thinking to do. If you don't know what you are doing, or having a bad day, then do something else.
