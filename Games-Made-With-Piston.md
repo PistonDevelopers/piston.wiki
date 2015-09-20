@@ -18,3 +18,4 @@
 * [Sea Birds' Breakfast](https://github.com/bvssvni/ld31)
 * [colonize (a Dwarf Fortress-alike roguelike)](https://github.com/indiv0/colonize) (under somewhat active development)
 * [minesweeper-rs] (https://github.com/Vinatorul/minesweeper-rs)
+* [rust-puzzlefighter (Puzzle Fighter/Swordfighting clone)](https://github.com/xaviershay/rust-puzzlefighter) (under active development)
