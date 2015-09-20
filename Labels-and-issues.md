@@ -24,7 +24,7 @@ To make progress, you need to spend brain cycles to reduce the amount of brain c
 **The problem is usually figuring out how to do things.**
 
 Therefore, you are free to use the issue tracker as much as you want for "thinking aloud".
-Creating issues, editing comments, and working on drafts is just as important as the coding bit.
+Creating issues, editing comments, and working on drafts is just as important as the coding part.
 
 Try to write down the overall goal, and break things down into easy tasks.
 The point is that when the planning is done, you don't have to spend as many brain cycles.
