@@ -17,7 +17,7 @@ There are two major ways to optimize:
 2. CPU/GPU cycles (2 000 000 000 Hz).
 
 Brains are a lot slower than computers for sequential operations,
-therefore it is very important to consider this as an important optimization.
+therefore it is very important to consider this as an optimization.
 
 To make progress, you need to spend brain cycles to reduce the amount of brain cycles required to get things done. A lot of brain cycles goes into making tasks possible.
 
