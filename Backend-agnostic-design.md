@@ -5,6 +5,13 @@ Backend agnostic design uses Rust's type system to offer multiple solutions to a
 
 Backend agnostic design leads to extra nodes in the dependency graphs, but scales better with size of a project.
 
+### Naming
+
+The name of a backend ends with `_` and the kind of abstraction:
+
+- `graphics` => `gfx_graphics`
+- `window` => `glutin_window`
+
 ### Motivation
 
 * More choices when shipping a product
@@ -19,7 +26,7 @@ The time of a programmer is shared between the projects that the programmer main
 
 **The problem is to reduce the cost of maintenance**
 
-Writing new code is not the problem. Brain cycles are expensive, so making small adjustments or design improvements costs relatively much compared to the benefit they bring. In general this leads to new code written all the time, while some people are stuck maintaining existing code that can't be deprecated. Overall this is an incredible waste of brain cycles because the short term benefit is given more weight than the long term.
+Writing new code is not the problem. Brain cycles are expensive, so making small adjustments or design improvements costs relatively much compared to the benefit they bring. In general this leads to new code written all the time, while some people are stuck maintaining existing code that can't be deprecated. This leads to a waste of brain cycles in the long term.
 
 The scope of the problem is not specifically tied to the number of dependencies or solving a particular use case. It is the users' desire to keep the overall system familiar and understandable when they move from one platform to the next. This is in line with the programmer's motivation of an ideal organization of libraries, where they can swap out one part with another to get things working on a new platform.
 
