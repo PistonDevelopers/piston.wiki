@@ -15,7 +15,7 @@ What we can do, is to figure out ways to work around them:
 
 - Wait a couple of days before implementing big decisions.
 - Use probability theory if you can make estimates.
-- If you can't make estimates, you can use the [notation for reasoning about consistentency](https://github.com/PistonDevelopers/piston/issues/963)
+- If you can't make estimates, you can use expressions like "usually true", as found in the [notation for reasoning about consistentency](https://github.com/PistonDevelopers/piston/issues/963)
 
 ### Probability theory
 
