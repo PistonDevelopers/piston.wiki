@@ -12,7 +12,7 @@ Therefore, policies are not community related, but addresses the practical issue
 ### Maintainers
 
 Any person can be a maintainer who contributes actively to a project.
-A project can have, or should ideally have, multiple maintainers.
+A project can have, or ideally should have, multiple maintainers.
 
 - The informal definition of a maintainer is "People who work actively on a project".
 Sometimes people do not wish to take a maintainer role explicitly even when contributing actively.
@@ -24,8 +24,7 @@ The period of time depends on the stability and feature completeness of the libr
 - Maintainer roles are highly informal and uses social interactions to form.
 There is no official appointment of maintainers, and people are free to take on the role themselves.
 - It is expected that big design decisions are followed by a "design rationale" as an issue labeled "information". This is to ensure that people can later track down the ideas.
-
-
+- Being a maintainers does not mean you have to follow up a project every day. You can take free whenever you want, without asking. Everybody has write access, so there are always people who can step in if there is a problem.
 
 ### Self merging
 
