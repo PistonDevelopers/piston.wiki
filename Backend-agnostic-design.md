@@ -1,15 +1,15 @@
 Backend agnostic design uses Rust's type system to offer multiple solutions to a narrow problem in a wide range of use cases.
 
 * Generic libraries in an ecosystem uses a common library with an abstraction designed for generic code
-* Back-ends depend on the common library to integrate with the rest of the ecosystem
+* Backends depend on the common library to integrate with the rest of the ecosystem
 
-Back-end agnostic design leads to extra nodes in the dependency graphs, but scales better with size of a project.
+Backend agnostic design leads to extra nodes in the dependency graphs, but scales better with size of a project.
 
 ### Motivation
 
 * More choices when shipping a product
 * Better for sharing source code
-* Quickly fix problems by swapping a back-end and see if that works
+* Quickly fix problems by swapping a backend and see if that works
 * Easier to compare, debug and benchmark different design
 * Composable with both cross and native platform programming
 
@@ -28,13 +28,13 @@ The scope of the problem is not specifically tied to the number of dependencies 
 
 Cross platform design is a similar, but not solving the problem. From a maintenance perspective, a cross platform design requires changes to the core library which the entire ecosystem depends on. When there is a new platform, a new version is often required, and then the ecosystem must be updated.
 
-Back-end agnostic design is a distributed version of cross platform design. With a modern programming language like Rust one can take advantage of generics to expose back-end specific features.
+Backend agnostic design is a distributed version of cross platform design. With a modern programming language like Rust one can take advantage of generics to expose backend specific features.
 
 ### Limitations
 
-Back-end agnostic design is not a tool for solving every problem imaginable.
+Backend agnostic design is not a tool for solving every problem imaginable.
 
 * The abstractions are intended for generic libraries, and users should not have to deal with them more than necessary
-* It is very hard to design back-end agnostic interfaces that captures all the requirements
+* It is very hard to design backend agnostic interfaces that captures all the requirements
 * There are often tradeoffs between performance and usability
 * It can make it harder to understand the overall architecture
