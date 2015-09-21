@@ -27,7 +27,7 @@ However, that is not what probability means.
 - 99% that A is true means that you expect 99 out of 100 cases to show A.
 It means that on average, 1 of 100 cases A does not happen (for real).
 If you believe 65 out of 100 cases is more accurate, then your estimate should be 65%.
-- When you say 99% and it turns out that 65% is the actual case, then you should update your beliefs to 65%.
+- When you say 99% and it turns out that 65% is the actual case, then you should update your beliefs to closer to 65%.
 - How to update your beliefs is mathematically formulated, but has different interpretations. It is a good idea to keep things simple. For slightly more complicated cases, [Bayes' theorem](https://en.wikipedia.org/wiki/Bayes'_theorem) is nice.
 
 For example, if there is a probability `P(A)` that A happens, and a probability `P(B)` that B happens,
