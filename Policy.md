@@ -24,7 +24,7 @@ The period of time depends on the stability and feature completeness of the libr
 - Maintainer roles are highly informal and uses social interactions to form.
 There is no official appointment of maintainers, and people are free to take on the role themselves.
 - It is expected that big design decisions are followed by a "design rationale" as an issue labeled "information". This is to ensure that people can later track down the ideas.
-- Being a maintainers does not mean you have to follow up a project every day. You can take free whenever you want, without asking. Everybody has write access, so there are always people who can step in if there is a problem.
+- Being a maintainers does not mean you have to follow up a project every day. You can take free whenever you want, without asking. Everybody have write access, so there are always people who can step in if there is a problem.
 
 ### Self merging
 
