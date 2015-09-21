@@ -2,62 +2,59 @@ What makes a robust library?
 
 In Rust ecosystems, it is common to prefer small libraries that focuses on a particular problem.
 
-The nature of every idea is that it tries to put itself in the center of the universe.
+* Narrow down the scope, because a library is not the center of the universe.
+* Everything comes at a cost: Lines of code, structs, traits, everything!
+* Use traits such that the implementation becomes reusable, e.g. a backend or a widget.
+* Global functions are straight forward and little can go wrong with them.
+* Too complex libraries often lead to dependency explosion of features that the users don't even need.
+* Build on top of shared abstractions, e.g. backend agnostic design.
+* Decouple dependencies, e.g. separate graphics and window.
+* There should be a way of working around the library if necessary.
+* Look at how people use the library.
 
-When designing libraries, one often have to consider the ideal thing from the perspective of the idea, and then make tradeoffs to integrate well with other libraries.
+[Rust Guidelines](https://aturon.github.io/)
 
-**Everything comes at a cost: Lines of code, structs, traits, everything!**
+### Properties
 
-### Dependency explosion
+When writing methods for getting and setting options, you can have `&mut self`, `self`, `&self` etc. which can lead to inconsistent usage across libraries. The conventions here are used in the piston core and piston-graphics, and I suggest them as guidelines for all Piston libraries.
 
-This a phenomena that when depending on a library of certain complexity, it tends to grow into multiple libraries over time. When there is need for new features in one dependency, it gets new dependencies. This leads to an "explosion" of dependencies that increases compile times and reduces the ratio of code that actually goes into the final product.
+- Whenever a method starts with `set_` it should take `&mut self`
+- Whenever there is a `set_` method and you need a get, it should start with `get_`
+- Methods without a prefix are either read only or take `self` and returns `Self`
 
-To avoid dependency explosion, one can use backend agnostic design and keep the common libraries small with few dependencies.
+This means that builder patterns doesn't need `set_` prefixes, for example:
 
-### Abstractions on top of abstractions
+```Rust
+let events = events.max_fps(60).ups(120);
+```
 
-The motivation to design abstractions is to reuse code that depends on the abstraction.
-There is no need to abstract over abstractions, unless they are different.
+The method without prefix never gets in the way for the read only version, because when a property is read only you do not need a builder version. It also makes it possible to add either a read only or builder method later without breaking the API.
 
-**Abstractions are for interfacing reusable code with different implementations**
+For mutable references to the interior of an object:
 
-When a library is only concerned with its own idea, it might enforce too much
-how other libraries should be written when depending on it.
-This leads to new abstractions to avoid the ideas of the libraries underneath, without adding significant new functionality.
+- `get_foo_mut` when there is a `set_` method
+- `foo_mut` when there is no `set_` method
 
-To write a good abstraction, one need to consider two things:
+### Default trait vs builder pattern
 
-* There should be a way of working around the library if necessary
-* The primary goal of the abstraction should be focus on how it interfaces
+Some APIs use the `Default` trait and public struct members instead of the builder pattern.
 
-Therefore, big ideas of design should be moved closer to the top of the dependency graph.
-It does not mean that you should avoid big ideas, but that they usually tend to be bad for interfacing.
+```Rust
+let a = Foo { field1: Some(val), ..Default::default() };
+```
 
-### People care about their problems
+vs
 
-When designing APIs, it is a good idea to consider what people care about.
-Usually they just want to solve the problem they have.
+```Rust
+let a = Foo::new().field1(val); // alternative `maybe_field1(Some(val))`
+```
 
-For example:
+The first version has the benefit of being more explicit,
+but the builder pattern is easier for refactoring methods into a trait.
+It is possible to use both approaches within the same library.
 
-* They want to get something on the screen
-* They want to start implementing their ideas
-* They want the choice of libraries to integrate well with other libraries
+### Rust API guidelines
 
-There are many tradeoffs you can make by understanding the problem more closely.
-Sometimes we put a lot of effort into a design around an idea,
-and then redesign it to match more closely to how the library was used, reducing the idea a bit.
+The Rust API guidelines distinguishes between Builder patterns and ordinary objects, so the `get_` prefix is removed for ordinary objects. See https://aturon.github.io/style/naming/README.html#getter/setter-methods-[rfc-344].
 
-### Traits are not the only way
-
-Traits are excellent for implementing one idea in different ways,
-but it tends to not scale comprehensively as building blocks for new ideas.
-
-* Trait implementations can not take advantage of stack context
-* It is hard to keep track of how the program executes if it is split into many method calls
-* Iterators, callbacks and generics is how people usually interface with code
-* Traits are often for creating new reusable code
-
-For example, a `Widget` is a good candidate for a trait, because it lets you reuse the implementation.
-
-For example, a `SendMessage` is not a good candidate if it is only used once. It could be just a function with a callback instead.
+In several Piston libraries the distinction between builders and ordinary objects is blurry, so we use `get_` to avoid breaking the API.
