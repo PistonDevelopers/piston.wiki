@@ -37,6 +37,9 @@ It also makes it harder for other people to follow the changes.
 * Do not push directly to PistonDevelopers
 * Use a branch on your fork and open PRs
 
+For small changes, such as fixing a spelling error in documentation using the browser,
+a temporarily branch can be created and deleted once the PR is merged.
+
 ### Self merging
 
 Most PRs deal with already planned issues, and are often done by people who know what they are doing.
