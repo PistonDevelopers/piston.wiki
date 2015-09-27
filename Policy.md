@@ -26,6 +26,17 @@ There is no official appointment of maintainers, and people are free to take on 
 - It is expected that big design decisions are followed by a "design rationale" as an issue labeled "information". This is to ensure that people can later track down the ideas.
 - Being a maintainers does not mean you have to follow up a project every day. You can take free whenever you want, without asking. Everybody have write access, so there are always people who can step in if there is a problem.
 
+### Work against your fork
+
+When working on a new feature, it is a good idea to use a separate branch on your fork.
+This makes branches unnecessary on the PistonDevelopers repo, in most cases.
+
+Working directly against PistonDevelopers is associated with larger risks of doing mistakes.
+It also makes it harder for other people to follow the changes.
+
+* Do not push directly to PistonDevelopers
+* Use a branch on your fork and open PRs
+
 ### Self merging
 
 Most PRs deal with already planned issues, and are often done by people who know what they are doing.
