@@ -79,3 +79,13 @@ When you want to open an discussion, do it in a separate issue.
 3. Use the "Discussion" label
 
 Don't post comments on issues that are irrelevant to the thing you want to discuss, when there is no label "Discussion". This is because the labels are the way people control their workflow, and it is a signal when discussion is wanted and when it gets in the way. If you think an issue should be discussed, then you can activate the label "Discussion", but opening an issue is the preferred way. It is important to maintain a space where maintainers and people working on the project can control, and the label system is the way we do this.
+
+### The Owner team
+
+The Owner team under PistonDevelopers have usually one task: To add people to the Admin group when they need the permissions. There is usually one person doing this task approximately 20 times a year.
+
+[Risk estimates](https://github.com/PistonDevelopers/piston/issues/888) recommends 3-5 people.
+
+The secondary task is being the last resort if some things go wrong. In the event of all these people being in a single location, it is recommended adding another person just in case.
+
+The Owner team has no special role except from those two tasks. The Admin group is spread across timezones and has almost the same permissions.
