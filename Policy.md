@@ -80,6 +80,14 @@ When you want to open an discussion, do it in a separate issue.
 
 Don't post comments on issues that are irrelevant to the thing you want to discuss, when there is no label "Discussion". This is because the labels are the way people control their workflow, and it is a signal when discussion is wanted and when it gets in the way. If you think an issue should be discussed, then you can activate the label "Discussion", but opening an issue is the preferred way. It is important to maintain a space where maintainers and people working on the project can control, and the label system is the way we do this.
 
+### The PistonDevelopers team
+
+This team has write access to all repos, but don't push directly. See "Self merging".
+
+### The Piston team
+
+This is a team reserved in case for the event somebody should not have write access, for some unknown reason. There is no role associated with this team, nor should be in the case multiple people are added to this team for different reasons.
+
 ### The Admin team
 
 This team has permissions to create repos. There is no upper limit of people that can be added to this group, but they should have a reason to need the permissions.
