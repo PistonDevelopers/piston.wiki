@@ -142,6 +142,7 @@ These libraries uses the [Gfx](https://github.com/gfx-rs/gfx) backend agnostic g
 
 ### Infrastructure
 
-- [docs](https://github.com/PistonDevelopers/docs) - Documentation for Piston's projects
-- [blog](https://github.com/PistonDevelopers/blog.piston.rs) - The Piston project's blog
-- [website](https://github.com/pistondevelopers/pistondevelopers.github.io) - The Piston project's website
+- [Piston docs](https://github.com/PistonDevelopers/docs) - Documentation for Piston's projects
+- [Piston blog](https://github.com/PistonDevelopers/blog.piston.rs) - The Piston project's blog
+- [Piston website](https://github.com/pistondevelopers/pistondevelopers.github.io) - The Piston project's website
+- [Hematite website](https://github.com/PistonDevelopers/hematite.piston.rs) - The Hematite project's website
