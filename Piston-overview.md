@@ -24,7 +24,7 @@ These libraries supports the functionality and integration between other librari
 - [piston-texture](https://github.com/PistonDevelopers/texture)
 - [current](https://github.com/PistonDevelopers/current/) - "Globals" for prototyping and diagnostics
 - [table](https://github.com/PistonDevelopers/table) - Dynamical typed Lua-like table structure
-- [texture_packer](https://github.com/PistonDevelopers/texture_packer) - Pre-pack images
+- [texture_packer](https://github.com/PistonDevelopers/texture_packer) - Pack small images together into larger ones
 
 ### Standalone libraries
 
