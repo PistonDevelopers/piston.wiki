@@ -110,7 +110,6 @@ These libraries uses the [Gfx](https://github.com/gfx-rs/gfx) backend agnostic g
 - [gfx_debug_draw](https://github.com/PistonDevelopers/gfx-debug-draw) - Rendering lines and text in 3D space
 - [piston3d-gfx_voxel](https://github.com/PistonDevelopers/gfx_voxel) - Voxel rendering
 - [piston-gfx_texture](https://github.com/PistonDevelopers/gfx_texture) - Integrates Gfx textures with Piston
-- [gfx_window_shared](https://github.com/PistonDevelopers/gfx_window_shared) - An alternative window backend using Gfx
 - [skeletal_animation](https://github.com/PistonDevelopers/skeletal_animation)
 
 ### Community projects
@@ -123,7 +122,9 @@ These libraries uses the [Gfx](https://github.com/gfx-rs/gfx) backend agnostic g
 
 - [inventory](https://github.com/PistonDevelopers/inventory) - Plugin management in Rust programs
 - [opengex](https://github.com/PistonDevelopers/opengex) - Rust library for OpenGEX format
+- [mush](https://github.com/PistonDevelopers/mush) - GUI for graphs
 - [truetype](https://github.com/PistonDevelopers/truetype) - Rust library for the TrueType format
+- [gfx_window_shared](https://github.com/PistonDevelopers/gfx_window_shared) - An alternative window backend using Gfx
 
 ### Productivity tools
 
