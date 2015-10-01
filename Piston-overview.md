@@ -134,6 +134,7 @@ These libraries uses the [Gfx](https://github.com/gfx-rs/gfx) backend agnostic g
 - [mush](https://github.com/PistonDevelopers/mush) - GUI for graphs
 - [truetype](https://github.com/PistonDevelopers/truetype) - Rust library for the TrueType format
 - [gfx_window_shared](https://github.com/PistonDevelopers/gfx_window_shared) - An alternative window backend using Gfx
+- [project_r](https://github.com/PistonDevelopers/project_r) - An ambitious multiplayer game
 
 ### Productivity tools
 
