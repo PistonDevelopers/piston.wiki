@@ -130,8 +130,11 @@ These libraries uses the [Gfx](https://github.com/gfx-rs/gfx) backend agnostic g
 
 ### Under planning/inactive/not-usable-yet
 
-- [inventory](https://github.com/PistonDevelopers/inventory) - Plugin management in Rust programs
+Sorted by activity.
+
+- [imageproc](https://github.com/pistondevelopers/imageproc) - Image processing operations
 - [opengex](https://github.com/PistonDevelopers/opengex) - Rust library for OpenGEX format
+- [inventory](https://github.com/PistonDevelopers/inventory) - Plugin management in Rust programs
 - [mush](https://github.com/PistonDevelopers/mush) - GUI for graphs
 - [truetype](https://github.com/PistonDevelopers/truetype) - Rust library for the TrueType format
 - [gfx_window_shared](https://github.com/PistonDevelopers/gfx_window_shared) - An alternative window backend using Gfx
