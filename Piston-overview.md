@@ -28,3 +28,4 @@ These libraries can be used separately or together with the Piston ecosystem. Th
 - [piston_collada](https://github.com/PistonDevelopers/piston_collada)
 - [wavefront_obj](https://github.com/PistonDevelopers/wavefront_obj)
 - [current](https://github.com/PistonDevelopers/current/) - "Globals" for prototyping and diagnostics
+- [table](https://github.com/PistonDevelopers/table) - Dynamical typed Lua-like table structure
