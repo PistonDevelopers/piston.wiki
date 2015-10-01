@@ -128,6 +128,7 @@ These libraries uses the [Gfx](https://github.com/gfx-rs/gfx) backend agnostic g
 
 ### Under planning/inactive/not-usable-yet
 
+- [array](https://github.com/PistonDevelopers/array) - Convenience methods for working with arrays
 - [inventory](https://github.com/PistonDevelopers/inventory) - Plugin management in Rust programs
 - [opengex](https://github.com/PistonDevelopers/opengex) - Rust library for OpenGEX format
 - [mush](https://github.com/PistonDevelopers/mush) - GUI for graphs
