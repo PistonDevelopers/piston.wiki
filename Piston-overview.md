@@ -44,6 +44,7 @@ These libraries supports the functionality and integration between other librari
 - [read_color](https://github.com/PistonDevelopers/read_color) - Read hex colors
 - [read_token](https://github.com/PistonDevelopers/read_token) - Read tokens using look-ahead
 - [range](https://github.com/PistonDevelopers/range) - Range addressing
+- [fps_counter](https://github.com/PistonDevelopers/fps_counter) - FPS counter
 - [piston-shaders](https://github.com/pistondevelopers/shaders) - Repository for GPU shaders
 
 ### Bindings
