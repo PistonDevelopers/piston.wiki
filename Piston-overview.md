@@ -64,7 +64,7 @@ Under PistonDevelopers:
 
 External:
 
-- [carboxyl_window](https://github.com/aepsil0n/carboxyl) - Functional reactive programming for window events
+- [carboxyl_window](https://github.com/aepsil0n/carboxyl) - Functional reactive programming for window events, GNU license
 - [elmesque](https://github.com/mitchmindtree/elmesque) - 2D graphics inspired by the Elm graphics modules
 
 ### Community projects
