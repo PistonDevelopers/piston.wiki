@@ -27,4 +27,4 @@ These libraries can be used separately or together with the Piston ecosystem. Th
 - [image](https://github.com/PistonDevelopers/image)
 - [piston_collada](https://github.com/PistonDevelopers/piston_collada)
 - [wavefront_obj](https://github.com/PistonDevelopers/wavefront_obj)
-- [current](https://github.com/PistonDevelopers/current/) - Type globals for prototyping and diagnostics
+- [current](https://github.com/PistonDevelopers/current/) - "Globals" for prototyping and diagnostics
