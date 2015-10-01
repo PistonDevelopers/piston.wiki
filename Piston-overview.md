@@ -41,3 +41,8 @@ These libraries can be used separately or together with the Piston ecosystem. Th
 - [redox](https://github.com/PistonDevelopers/redox) - Game competition website, using Rust server stack
 - [hematite](https://github.com/PistonDevelopers/hematite) - A Minecraft client
 - [hematite_server](https://github.com/PistonDevelopers/hematite_server) - A Minecraft server
+
+### Productivity tools
+
+- [VisualRust](https://github.com/pistondevelopers/visualrust) - A Rust plugin for Visual Studio
+- [Eco](https://github.com/pistondevelopers/eco) - Rust ecosystem breaking change analysis
