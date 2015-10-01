@@ -122,6 +122,7 @@ These libraries uses the [Gfx](https://github.com/gfx-rs/gfx) backend agnostic g
 ### Under planning/inactive
 
 - [inventory](https://github.com/PistonDevelopers/inventory) - Plugin management
+- [truetype](https://github.com/PistonDevelopers/truetype) - Rust library for the TrueType format
 
 ### Productivity tools
 
