@@ -52,6 +52,7 @@ These are bindings to C libraries.
 
 - [freetype-rs](https://github.com/PistonDevelopers/freetype-rs) - Safe wrappers for FreeType fonts
 - [freetype-sys](https://github.com/PistonDevelopers/freetype-sys) - Low level wrappers for FreeType fonts
+- [physfs-rs](https://github.com/PistonDevelopers/physfs-rs) - PhysFS bindings
 
 ### Standalone libraries
 
@@ -115,6 +116,10 @@ These libraries uses the [Gfx](https://github.com/gfx-rs/gfx) backend agnostic g
 - [redox](https://github.com/PistonDevelopers/redox) - Game competition website, using Rust server stack
 - [hematite](https://github.com/PistonDevelopers/hematite) - A Minecraft client
 - [hematite_server](https://github.com/PistonDevelopers/hematite_server) - A Minecraft server
+
+### Under planning/inactive
+
+- [inventory](https://github.com/PistonDevelopers/inventory) - Plugin management
 
 ### Productivity tools
 
