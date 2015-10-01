@@ -21,6 +21,8 @@ These libraries supports the functionality and integration between other librari
 - [piston-viewport](https://github.com/PistonDevelopers/viewport)
 - [piston-float](https://github.com/PistonDevelopers/float)
 - [piston-texture](https://github.com/PistonDevelopers/texture)
+- [current](https://github.com/PistonDevelopers/current/) - "Globals" for prototyping and diagnostics
+- [table](https://github.com/PistonDevelopers/table) - Dynamical typed Lua-like table structure
 
 ### Standalone libraries
 
@@ -29,5 +31,3 @@ These libraries can be used separately or together with the Piston ecosystem. Th
 - [image](https://github.com/PistonDevelopers/image)
 - [piston_collada](https://github.com/PistonDevelopers/piston_collada)
 - [wavefront_obj](https://github.com/PistonDevelopers/wavefront_obj)
-- [current](https://github.com/PistonDevelopers/current/) - "Globals" for prototyping and diagnostics
-- [table](https://github.com/PistonDevelopers/table) - Dynamical typed Lua-like table structure
