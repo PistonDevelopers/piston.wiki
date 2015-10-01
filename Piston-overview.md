@@ -35,6 +35,13 @@ These libraries supports the functionality and integration between other librari
 - [texture_packer](https://github.com/PistonDevelopers/texture_packer) - Pack small images together into larger ones
 - [piston-shaders](https://github.com/pistondevelopers/shaders) - Repository for GPU shaders
 
+### Bindings
+
+These are bindings to C libraries.
+
+- [freetype-rs](https://github.com/PistonDevelopers/freetype-rs) - Safe wrappers for FreeType fonts
+- [freetype-sys](https://github.com/PistonDevelopers/freetype-sys) - Low level wrappers for FreeType fonts
+
 ### Standalone libraries
 
 These libraries can be used separately or together with the Piston ecosystem. The reason is to decouple dependencies such that the functionality in these libraries can be reused as much as possible.
@@ -44,6 +51,7 @@ These libraries can be used separately or together with the Piston ecosystem. Th
 - [wavefront_obj](https://github.com/PistonDevelopers/wavefront_obj) - Simple 3D format
 - [hematite_nbt](https://github.com/PistonDevelopers/hematite_nbt) - Minecraft's Named Binary Tag (NBT) format
 - [piston_meta](https://github.com/PistonDevelopers/meta) - Meta parsing for domain specific text formats
+- [asset_store](https://github.com/PistonDevelopers/asset_store) - Unified method of loading asssets
 
 ### Backends
 
