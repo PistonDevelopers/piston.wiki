@@ -30,6 +30,14 @@ These libraries supports the functionality and integration between other librari
 
 These libraries can be used separately or together with the Piston ecosystem. The reason is to decouple dependencies such that the functionality in these libraries can be reused as much as possible.
 
-- [image](https://github.com/PistonDevelopers/image)
-- [piston_collada](https://github.com/PistonDevelopers/piston_collada)
-- [wavefront_obj](https://github.com/PistonDevelopers/wavefront_obj)
+- [image](https://github.com/PistonDevelopers/image) - Image encoding and decoding
+- [piston_collada](https://github.com/PistonDevelopers/piston_collada) - Advanced standard format for 3D
+- [wavefront_obj](https://github.com/PistonDevelopers/wavefront_obj) - Simple 3D format
+- [hematite_nbt](https://github.com/PistonDevelopers/hematite_nbt) - Minecraft's Named Binary Tag (NBT) format
+- [piston_meta](https://github.com/PistonDevelopers/meta) - Meta parsing for domain specific text formats
+
+### Community projects
+
+- [redox](https://github.com/PistonDevelopers/redox) - Game competition website, using Rust server stack
+- [hematite](https://github.com/PistonDevelopers/hematite) - A Minecraft client
+- [hematite_server](https://github.com/PistonDevelopers/hematite_server) - A Minecraft server
