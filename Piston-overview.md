@@ -77,3 +77,9 @@ External:
 
 - [VisualRust](https://github.com/pistondevelopers/visualrust) - A Rust plugin for Visual Studio
 - [Eco](https://github.com/pistondevelopers/eco) - Rust ecosystem breaking change analysis
+
+### Infrastructure
+
+- [docs](https://github.com/PistonDevelopers/docs) - Documentation for Piston's projects
+- [blog](https://github.com/PistonDevelopers/blog.piston.rs) - The Piston project's blog
+- [website](https://github.com/pistondevelopers/pistondevelopers.github.io) - The Piston project's website
