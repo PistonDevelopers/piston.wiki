@@ -43,6 +43,7 @@ These libraries supports the functionality and integration between other librari
 - [select_color](https://github.com/PistonDevelopers/select_color) - Color selection
 - [read_color](https://github.com/PistonDevelopers/read_color) - Read hex colors
 - [read_token](https://github.com/PistonDevelopers/read_token) - Read tokens using look-ahead
+- [range](https://github.com/PistonDevelopers/range) - Range addressing
 - [piston-shaders](https://github.com/pistondevelopers/shaders) - Repository for GPU shaders
 
 ### Bindings
