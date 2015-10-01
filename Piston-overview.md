@@ -77,6 +77,16 @@ External:
 - [carboxyl_window](https://github.com/aepsil0n/carboxyl) - Functional reactive programming for window events, GNU license
 - [elmesque](https://github.com/mitchmindtree/elmesque) - 2D graphics inspired by the Elm graphics modules
 
+### Gfx libraries
+
+These libraries uses the [Gfx](https://github.com/gfx-rs/gfx) backend agnostic graphics API.
+
+- [dev_menu](https://github.com/PistonDevelopers/dev_menu) - Uses pistoncore-input
+- [gfx_debug_draw](https://github.com/PistonDevelopers/gfx-debug-draw) - Rendering lines and text in 3D space
+- [piston-gfx_texture](https://github.com/PistonDevelopers/gfx_texture) - Integrates Gfx textures with Piston
+- [gfx_window_shared](https://github.com/PistonDevelopers/gfx_window_shared) - An alternative window backend using Gfx
+- [skeletal_animation](https://github.com/PistonDevelopers/skeletal_animation)
+
 ### Community projects
 
 - [redox](https://github.com/PistonDevelopers/redox) - Game competition website, using Rust server stack
