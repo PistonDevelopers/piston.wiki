@@ -69,6 +69,7 @@ Under PistonDevelopers:
 
 - [conrod](https://github.com/PistonDevelopers/conrod/) - Immediate UI
 - [piston2d-sprite](https://github.com/PistonDevelopers/sprite) - Sprite animation
+- [piston-ai_behavior](https://github.com/pistondevelopers/ai_behavior) - AI behavior trees
 
 External:
 
