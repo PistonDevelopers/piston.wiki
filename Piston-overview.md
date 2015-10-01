@@ -40,6 +40,7 @@ These libraries supports the functionality and integration between other librari
 - [current](https://github.com/PistonDevelopers/current/) - "Globals" for prototyping and diagnostics
 - [table](https://github.com/PistonDevelopers/table) - Dynamical typed Lua-like table structure
 - [texture_packer](https://github.com/PistonDevelopers/texture_packer) - Pack small images together into larger ones
+- [select_color](https://github.com/PistonDevelopers/select_color) - Color selection
 - [piston-shaders](https://github.com/pistondevelopers/shaders) - Repository for GPU shaders
 
 ### Bindings
