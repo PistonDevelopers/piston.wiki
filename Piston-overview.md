@@ -7,6 +7,7 @@ These are places to get started with Piston.
 - [piston-examples](https://github.com/PistonDevelopers/piston-examples) - Small examples
 - [piston-tutorials](https://github.com/pistondevelopers/piston-tutorials) - Getting started
 - [piston wiki](https://github.com/PistonDevelopers/piston/wiki) - Information for people working on the Piston project
+- [piston_window](https://github.com/pistondevelopers/piston_window) - A window wrapper for convenience
 
 ### Demonstrations
 
