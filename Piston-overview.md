@@ -1,0 +1,21 @@
+Here is an overview of the Piston architecture:
+
+### The Piston core
+
+These libraries models the input, window and event loop. The reason is to write generic libraries that work across projects.
+
+- [pistoncore-input](https://github.com/PistonDevelopers/piston/tree/master/src/input)
+- [pistoncore-window](https://github.com/PistonDevelopers/piston/tree/master/src/window)
+- [pistoncore-event_loop](https://github.com/PistonDevelopers/piston/tree/master/src/event_loop)
+- [piston](https://github.com/PistonDevelopers/piston) - reexports core libraries
+
+### Utility libraries
+
+These libraries supports the functionality and integration between other libraries. They are small and simple. The reason is to give the user free choice of higher level libraries that overlaps in functionality, but keep the integration internally in Piston.
+
+- [vecmath](https://github.com/PistonDevelopers/vecmath)
+- [interpolation](https://github.com/pistondevelopers/interpolation)
+- [shader_version](https://github.com/pistondevelopers/shader_version)
+- [piston-viewport](https://github.com/PistonDevelopers/viewport)
+- [piston-float](https://github.com/PistonDevelopers/float)
+- [piston-texture](https://github.com/PistonDevelopers/texture)
