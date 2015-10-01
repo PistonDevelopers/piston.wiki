@@ -1,6 +1,6 @@
 Here is an overview of the Piston architecture. Everything is developed under the MIT license, unless specified otherwise.
 
-### Examples/tutorials
+### Examples/tutorials/getting started
 
 These are places to get started with Piston.
 
