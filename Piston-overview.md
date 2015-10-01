@@ -25,6 +25,7 @@ These libraries supports the functionality and integration between other librari
 - [current](https://github.com/PistonDevelopers/current/) - "Globals" for prototyping and diagnostics
 - [table](https://github.com/PistonDevelopers/table) - Dynamical typed Lua-like table structure
 - [texture_packer](https://github.com/PistonDevelopers/texture_packer) - Pack small images together into larger ones
+- [piston-shaders](https://github.com/pistondevelopers/shaders) - Repository for GPU shaders
 
 ### Standalone libraries
 
@@ -35,6 +36,22 @@ These libraries can be used separately or together with the Piston ecosystem. Th
 - [wavefront_obj](https://github.com/PistonDevelopers/wavefront_obj) - Simple 3D format
 - [hematite_nbt](https://github.com/PistonDevelopers/hematite_nbt) - Minecraft's Named Binary Tag (NBT) format
 - [piston_meta](https://github.com/PistonDevelopers/meta) - Meta parsing for domain specific text formats
+
+### Backends
+
+These integrates Piston with various external APIs. The window and graphics backends are decoupled. The reason is greater flexibility when shipping a product, easier to compare API design and performance, and works both for cross and native platforms.
+
+Window (uses the [piston](https://github.com/PistonDevelopers/piston) core):
+
+- [pistoncore-glfw_window](https://github.com/pistondevelopers/glfw_window)
+- [pistoncore-glutin_window](https://github.com/pistondevelopers/glutin_window)
+- [pistoncore-sdl2_window](https://github.com/PistonDevelopers/sdl2_window)
+
+2D graphics (uses [piston2d-graphics](https://github.com/PistonDevelopers/graphics/):
+
+- [piston2d-opengl_graphics](https://github.com/pistondevelopers/opengl_graphics)
+- [piston2d-gfx_graphics](https://github.com/pistondevelopers/gfx_graphics)
+- [piston2d-glium_graphics](https://github.com/pistondevelopers/glium_graphics)
 
 ### Community projects
 
