@@ -16,6 +16,7 @@ These libraries supports the functionality and integration between other librari
 - [vecmath](https://github.com/PistonDevelopers/vecmath)
 - [quaternion](https://github.com/pistondevelopers/quaternion)
 - [dual_quaternion](https://github.com/pistondevelopers/dual_quaternion)
+- [piston3d-cam](https://github.com/PistonDevelopers/cam)
 - [interpolation](https://github.com/pistondevelopers/interpolation)
 - [shader_version](https://github.com/pistondevelopers/shader_version)
 - [piston-viewport](https://github.com/PistonDevelopers/viewport)
