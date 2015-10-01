@@ -53,6 +53,20 @@ Window (uses the [piston](https://github.com/PistonDevelopers/piston) core):
 - [piston2d-gfx_graphics](https://github.com/pistondevelopers/gfx_graphics)
 - [piston2d-glium_graphics](https://github.com/pistondevelopers/glium_graphics)
 
+### Libraries that extends Piston
+
+These libraries leverages the functionality of Piston into higher level features.
+
+Under PistonDevelopers:
+
+- [conrod](https://github.com/PistonDevelopers/conrod/) - Immediate UI
+- [piston2d-sprite](https://github.com/PistonDevelopers/sprite) - Sprite animation
+
+External:
+
+- [carboxyl_window](https://github.com/aepsil0n/carboxyl) - Functional reactive programming for window events
+- [elmesque](https://github.com/mitchmindtree/elmesque) - 2D graphics inspired by the Elm graphics modules
+
 ### Community projects
 
 - [redox](https://github.com/PistonDevelopers/redox) - Game competition website, using Rust server stack
