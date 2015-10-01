@@ -67,6 +67,12 @@ These libraries can be used separately or together with the Piston ecosystem. Th
 - [piston_meta](https://github.com/PistonDevelopers/meta) - Meta parsing for domain specific text formats
 - [asset_store](https://github.com/PistonDevelopers/asset_store) - Unified method of loading asssets
 
+### Image formats & processing
+
+- [image](https://github.com/PistonDevelopers/image) - Collects encoders and decoders
+- [gif](https://github.com/PistonDevelopers/image-gif) - GIF encoder and decoder
+- [png](https://github.com/PistonDevelopers/image-png) - PNG decoder
+
 ### Backends
 
 These integrates Piston with various external APIs. The window and graphics backends are decoupled. The reason is greater flexibility when shipping a product, easier to compare API design and performance, and works both for cross and native platforms.
