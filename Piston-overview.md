@@ -45,6 +45,7 @@ These libraries supports the functionality and integration between other librari
 - [read_token](https://github.com/PistonDevelopers/read_token) - Read tokens using look-ahead
 - [range](https://github.com/PistonDevelopers/range) - Range addressing
 - [fps_counter](https://github.com/PistonDevelopers/fps_counter) - FPS counter
+- [find_folder](https://github.com/PistonDevelopers/find_folder) - Find a folder from current directory
 - [piston-shaders](https://github.com/pistondevelopers/shaders) - Repository for GPU shaders
 
 ### Bindings
