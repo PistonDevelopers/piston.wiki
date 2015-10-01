@@ -121,7 +121,8 @@ These libraries uses the [Gfx](https://github.com/gfx-rs/gfx) backend agnostic g
 
 ### Under planning/inactive/not-usable-yet
 
-- [inventory](https://github.com/PistonDevelopers/inventory) - Plugin management
+- [inventory](https://github.com/PistonDevelopers/inventory) - Plugin management in Rust programs
+- [opengex](https://github.com/PistonDevelopers/opengex) - Rust library for OpenGEX format
 - [truetype](https://github.com/PistonDevelopers/truetype) - Rust library for the TrueType format
 
 ### Productivity tools
