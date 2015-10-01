@@ -46,6 +46,7 @@ These libraries supports the functionality and integration between other librari
 - [range](https://github.com/PistonDevelopers/range) - Range addressing
 - [fps_counter](https://github.com/PistonDevelopers/fps_counter) - FPS counter
 - [find_folder](https://github.com/PistonDevelopers/find_folder) - Find a folder from current directory
+- [array](https://github.com/PistonDevelopers/array) - Convenience methods for working with arrays
 - [piston-shaders](https://github.com/pistondevelopers/shaders) - Repository for GPU shaders
 
 ### Bindings
@@ -128,7 +129,6 @@ These libraries uses the [Gfx](https://github.com/gfx-rs/gfx) backend agnostic g
 
 ### Under planning/inactive/not-usable-yet
 
-- [array](https://github.com/PistonDevelopers/array) - Convenience methods for working with arrays
 - [inventory](https://github.com/PistonDevelopers/inventory) - Plugin management in Rust programs
 - [opengex](https://github.com/PistonDevelopers/opengex) - Rust library for OpenGEX format
 - [mush](https://github.com/PistonDevelopers/mush) - GUI for graphs
