@@ -119,7 +119,7 @@ These libraries uses the [Gfx](https://github.com/gfx-rs/gfx) backend agnostic g
 - [hematite](https://github.com/PistonDevelopers/hematite) - A Minecraft client
 - [hematite_server](https://github.com/PistonDevelopers/hematite_server) - A Minecraft server
 
-### Under planning/inactive
+### Under planning/inactive/not-usable-yet
 
 - [inventory](https://github.com/PistonDevelopers/inventory) - Plugin management
 - [truetype](https://github.com/PistonDevelopers/truetype) - Rust library for the TrueType format
