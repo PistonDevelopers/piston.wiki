@@ -138,6 +138,7 @@ These libraries uses the [Gfx](https://github.com/gfx-rs/gfx) backend agnostic g
 - [graphics-lab](https://github.com/PistonDevelopers/graphics-lab) - Visualize and test 2D graphics
 - [axis_helper](https://github.com/PistonDevelopers/axis_helper) - A 3D axis helper
 - [control_point](https://github.com/PistonDevelopers/control_point) - Manipulating control points
+- [vec](https://github.com/PistonDevelopers/vec) - SIMD instructions for generic vectors
 
 ### Productivity tools
 
