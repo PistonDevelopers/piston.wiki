@@ -1,4 +1,4 @@
-Here is an overview of the Piston architecture:
+Here is an overview of the Piston architecture. Everything is developed under the MIT license, unless specified otherwise.
 
 ### The Piston core
 
