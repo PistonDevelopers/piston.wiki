@@ -8,6 +8,13 @@ These are places to get started with Piston.
 - [piston-tutorials](https://github.com/pistondevelopers/piston-tutorials) - Getting started
 - [piston wiki](https://github.com/PistonDevelopers/piston/wiki) - Information for people working on the Piston project
 
+### Demonstrations
+
+These projects demonstrates the functionality of Piston.
+
+- [skeletal_animation_demo](https://github.com/PistonDevelopers/skeletal_animation_demo) - Demonstrates 3D skeletal animation using Gfx
+- [piston-music](https://github.com/PistonDevelopers/music) - Writing a simple but safe background music library using SDL2 and [current](https://github.com/pistondevelopers/current) library
+
 ### The Piston core
 
 These libraries models the input, window and event loop. The reason is to write generic libraries that work across projects.
