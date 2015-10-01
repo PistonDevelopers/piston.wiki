@@ -37,7 +37,7 @@ These libraries supports the functionality and integration between other librari
 - [piston-viewport](https://github.com/PistonDevelopers/viewport)
 - [piston-float](https://github.com/PistonDevelopers/float)
 - [piston-texture](https://github.com/PistonDevelopers/texture)
-- [current](https://github.com/PistonDevelopers/current/) - "Globals" for prototyping and diagnostics
+- [current](https://github.com/PistonDevelopers/current/) - "Globals" for prototyping, high level libraries, diagnostics
 - [table](https://github.com/PistonDevelopers/table) - Dynamical typed Lua-like table structure
 - [texture_packer](https://github.com/PistonDevelopers/texture_packer) - Pack small images together into larger ones
 - [select_color](https://github.com/PistonDevelopers/select_color) - Color selection
