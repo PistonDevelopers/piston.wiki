@@ -14,6 +14,8 @@ These libraries models the input, window and event loop. The reason is to write 
 These libraries supports the functionality and integration between other libraries. They are small and simple. The reason is to give the user free choice of higher level libraries that overlaps in functionality, but keep the integration internally in Piston.
 
 - [vecmath](https://github.com/PistonDevelopers/vecmath)
+- [quaternion](https://github.com/pistondevelopers/quaternion)
+- [dual_quaternion](https://github.com/pistondevelopers/dual_quaternion)
 - [interpolation](https://github.com/pistondevelopers/interpolation)
 - [shader_version](https://github.com/pistondevelopers/shader_version)
 - [piston-viewport](https://github.com/PistonDevelopers/viewport)
