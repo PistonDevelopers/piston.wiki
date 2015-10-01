@@ -63,13 +63,14 @@ Window (uses the [piston](https://github.com/PistonDevelopers/piston) core):
 
 ### Libraries that extends Piston
 
-These libraries leverages the functionality of Piston into higher level features.
+These libraries leverages the generic functionality of Piston into higher level features.
 
 Under PistonDevelopers:
 
 - [conrod](https://github.com/PistonDevelopers/conrod/) - Immediate UI
-- [piston2d-sprite](https://github.com/PistonDevelopers/sprite) - Sprite animation
 - [piston-ai_behavior](https://github.com/pistondevelopers/ai_behavior) - AI behavior trees
+- [piston2d-sprite](https://github.com/PistonDevelopers/sprite) - Sprite animation
+- [piston2d-shapes](https://github.com/PistonDevelopers/shapes) - Convenience structs for 2D shapes
 
 External:
 
