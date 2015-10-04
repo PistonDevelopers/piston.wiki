@@ -37,6 +37,7 @@ These libraries supports the functionality and integration between other librari
 - [shader_version](https://github.com/pistondevelopers/shader_version)
 - [piston-viewport](https://github.com/PistonDevelopers/viewport)
 - [piston-float](https://github.com/PistonDevelopers/float)
+- [piston-rect](https://github.com/PistonDevelopers/rect) - Simple rectangle layout
 - [piston-texture](https://github.com/PistonDevelopers/texture)
 - [current](https://github.com/PistonDevelopers/current/) - "Globals" for prototyping, high level libraries, diagnostics
 - [table](https://github.com/PistonDevelopers/table) - Dynamical typed Lua-like table structure
