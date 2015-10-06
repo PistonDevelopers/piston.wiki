@@ -134,6 +134,7 @@ These libraries uses the [Gfx](https://github.com/gfx-rs/gfx) backend agnostic g
 Sorted by activity.
 
 - [imageproc](https://github.com/pistondevelopers/imageproc) - Image processing operations
+- [editor](https://github.com/PistonDevelopers/editor) - Editor interface
 - [opengex](https://github.com/PistonDevelopers/opengex) - Rust library for OpenGEX format
 - [inventory](https://github.com/PistonDevelopers/inventory) - Plugin management in Rust programs
 - [mush](https://github.com/PistonDevelopers/mush) - GUI for graphs
