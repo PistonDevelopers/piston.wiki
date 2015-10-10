@@ -141,7 +141,6 @@ Sorted by activity.
 - [mush](https://github.com/PistonDevelopers/mush) - GUI for graphs
 - [truetype](https://github.com/PistonDevelopers/truetype) - Rust library for the TrueType format
 - [gfx_window_shared](https://github.com/PistonDevelopers/gfx_window_shared) - An alternative window backend using Gfx
-- [project_r](https://github.com/PistonDevelopers/project_r) - An ambitious multiplayer game
 - [graphics-lab](https://github.com/PistonDevelopers/graphics-lab) - Visualize and test 2D graphics
 - [axis_helper](https://github.com/PistonDevelopers/axis_helper) - A 3D axis helper
 - [control_point](https://github.com/PistonDevelopers/control_point) - Manipulating control points
