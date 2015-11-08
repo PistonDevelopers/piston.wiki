@@ -19,3 +19,4 @@
 * [colonize (a Dwarf Fortress-alike roguelike)](https://github.com/indiv0/colonize) (under somewhat active development)
 * [minesweeper-rs] (https://github.com/Vinatorul/minesweeper-rs)
 * [Puzzle Fighter/Swordfighting clone](https://github.com/xaviershay/rust-puzzlefighter) (under active development)
+* [cdb-rust](https://github.com/ryo33/cdb-rust)
