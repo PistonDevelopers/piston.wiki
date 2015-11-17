@@ -17,7 +17,7 @@ The patent is a system for granting limited monopoly for the inventor of a produ
 
 At the core of every patent system, there is a concept called "prior art". When something already exists, the patent application is usually rejected. Publishing the invention prior to filing a patent normally counts as prior art.
 
-Some companies make a business model of filing patent lawsuits to eliminate competition (protecting a monopoly) or get a piece of the income on a product (instead of offering a better product or to a lower price). In some of cases, it does not matter whether the patent is actually violated, but to threat the developer economically through the costs associated with the lawsuit, into giving the company suing some money. Therefore, the existence of prior art alone might not be an efficient protection.
+Some companies make a business model of filing patent lawsuits to eliminate competition (protecting a monopoly) or get a piece of the income on a product (instead of offering a better product or to a lower price). In some cases, it does not matter whether the patent is actually violated, but to threat the developer economically through the costs associated with the lawsuit, into giving the company suing some money. Therefore, the existence of prior art alone might not be an efficient protection.
 
 In open source particular, it is easier to find out whether a seemingly patent violation occurs, which makes it easier to cherry pick where the company believe they have a good case.
 
