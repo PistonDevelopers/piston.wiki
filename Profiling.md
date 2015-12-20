@@ -20,6 +20,21 @@ Alice believes that drawing triangles clockwise is faster than drawing them coun
 She thinks of a specific use case when clockwise might be faster, and then writes a test to check it.
 However, she forgot to think of other use cases where counter clockwise might be faster.
 
+### Optimize bottlenecks
+
+Profiling is about finding where optimization is most beneficial.
+
+The most essential thing about bottlenecks: Some improvements are order of magnitudes more important than others.
+
+Only because improving X is possible, does not prove that it is the most important thing to do.
+
+Example:
+
+Alice knows that drawing triangles clockwise than counter clockwise might improve performance 50%.
+However, the 50% is only called once, so the actual improvement is 0.0005% of total time.
+If Alice used profiling to find the bottleneck first, she could improved performance with 0.05%.
+Optimizing the bottleneck is 100x more important in this case.
+
 ### Performance is often not the only goal
 
 Whenever there is a finite amount of multiple resources, a single goal might lead to waste of resources.
@@ -108,3 +123,7 @@ The method works as following:
 The graph in the spread sheetshows whether the algorithm is above linear or below.
 
 If the prediction is 100%, then the `b` factor can be used to predict performance for larger `N`.
+
+### Run 3 times, delete slowest one
+
+This technique when sharing data is useful to reduce background noise from other tasks running on the same computer.
