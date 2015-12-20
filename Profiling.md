@@ -74,3 +74,13 @@ Caveats:
 
 - Only measures the performance for a specific scene
 - Can only be used when in-deterministic behavior does not influence results
+
+### Tools for profiling
+
+OSX: [Instruments](https://en.wikipedia.org/wiki/Instruments_%28application%29)
+
+### Profiling in Rust
+
+[hprof](https://github.com/cmr/hprof) is a way to profile in Rust code.
+
+- Notice that measuring time adds overhead, so this method can be unreliable on fine-tuned profiling data.
