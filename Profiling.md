@@ -83,4 +83,13 @@ OSX: [Instruments](https://en.wikipedia.org/wiki/Instruments_%28application%29)
 
 [hprof](https://github.com/cmr/hprof) is a way to profile in Rust code.
 
-- Notice that measuring time adds overhead, so this method can be unreliable on fine-tuned profiling data.
+- Notice that measuring time adds overhead, so this method can be unreliable on fine-tuned profiling data
+
+### Analysis
+
+Making decisions based on profiling can be hard, but here are some thumb rules:
+
+- Changing a single setting and compare cases that are otherwise equal can lead to useful insights
+- There is always an unknown number of factors that affects the results, so don't draw conclusions like "X will always be faster than Y for all cases" when the cases are unknown
+- If behavior is in-deterministic, then "X is faster than Y" can be interpreted as "X is usually faster than Y"
+- Some algorithms can be tested automatically for `O(N)`, finding coefficient in equation `y = a + b * x`
