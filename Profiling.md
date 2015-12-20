@@ -17,5 +17,5 @@ When beliefs are formed prior to testing, it is easy to design tests to confirm 
 Example:
 
 Alice believes that drawing triangles clockwise is faster than drawing them counter clockwise.
-She thinks of a specific use case when this is faster, and then writes a test to check it.
-However, she forgot to think of other use cases where counter clockwise is faster.
+She thinks of a specific use case when clockwise might be faster, and then writes a test to check it.
+However, she forgot to think of other use cases where counter clockwise might be faster.
