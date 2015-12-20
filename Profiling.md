@@ -44,3 +44,33 @@ This is a major reason why a single profiling test should NOT be used blindly to
 - Bugs in graphics drivers
 - Different versions of the Rust compiler
 - In-deterministic application logic
+
+Example:
+
+Alice has a desktop background that changes with an animated transition every 5 minutes.
+This causes the program to slow down in one case, leading Alice to draw the wrong conclusion about the results.
+
+### Benchmark mode
+
+All performance measurements have errors, but this varies depending on the method used.
+
+One of the few reliable ways to test an entire game engine is to run the game loop in "benchmark mode".
+
+The benchmark mode runs the game loop without thread sleeps or user input.
+If the application logic is deterministic, then two runs of the same program should take approximately same amount of time.
+
+Example:
+
+```
+let mut frames = (0..2000).into_iter();
+for e in events.bench_mode(true) {
+    if let Some(_) = e.render_args() {
+        if frames.next().is_none() { break; }
+    }
+}
+```
+
+Caveats:
+
+- Only measures the performance for a specific scene
+- Can only be used when in-deterministic behavior does not influence results
