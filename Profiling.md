@@ -19,3 +19,17 @@ Example:
 Alice believes that drawing triangles clockwise is faster than drawing them counter clockwise.
 She thinks of a specific use case when clockwise might be faster, and then writes a test to check it.
 However, she forgot to think of other use cases where counter clockwise might be faster.
+
+### Performance is often not the only goal
+
+Whenever there is a finite amount of multiple resources, a single goal might lead to waste of resources.
+
+Because performance is easy to measure, it is also harder to communicate the importance of other goals.
+
+Examples:
+
+- Ergonomics
+- Conceptually simple design
+- Finishing within 2 years? 5 years?
+- Cost of brain cycles when maintaining project
+- Portability
