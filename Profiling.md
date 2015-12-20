@@ -14,3 +14,8 @@ In general, there are more ways a hypothesis can be wrong than there are ways it
 
 When beliefs are formed prior to testing, it is easy to design tests to confirm the hypothesis, while lacking tests to check for cases that indicate the hypothesis is false.
 
+Example:
+
+Alice believes that drawing triangles clockwise is faster than drawing them counter clockwise.
+She thinks of a specific use case when this is faster, and then writes a test to check it.
+However, she forgot to think of other use cases where counter clockwise is faster.
