@@ -33,3 +33,14 @@ Examples:
 - Finishing within 2 years? 5 years?
 - Cost of brain cycles when maintaining project
 - Portability
+
+### Different setup, different performance characteristics
+
+This is a major reason why a single profiling test should NOT be used blindly to make major decisions:
+
+- Some hardware architectures are faster at certain operations than others
+- Background tasks creating noise when profiling
+- Different operating systems have in-deterministic differences in multi-thread behavior
+- Bugs in graphics drivers
+- Different versions of the Rust compiler
+- In-deterministic application logic
