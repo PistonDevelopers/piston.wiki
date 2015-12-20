@@ -92,4 +92,19 @@ Making decisions based on profiling can be hard, but here are some thumb rules:
 - Changing a single setting and compare cases that are otherwise equal can lead to useful insights
 - There is always an unknown number of factors that affects the results, so don't draw conclusions like "X will always be faster than Y for all cases" when the cases are unknown
 - If behavior is in-deterministic, then "X is faster than Y" can be interpreted as "X is usually faster than Y"
-- Some algorithms can be tested automatically for `O(N)`, finding coefficient in equation `y = a + b * x`
+- Some algorithms can be tested automatically for `O(N)`
+
+### Testing for O(N)
+
+In some cases, you want to know how performance scales with the number of inputs to an algorithm.
+
+This can be done using [this spreadsheet](https://github.com/PistonDevelopers/turbine/blob/master/external-overhead-per-item.ods?raw=true).
+
+The method works as following:
+
+1. Find the coefficient in equation `O(N) = a + b * N` where `N` is number of inputs
+2. If the algorithm is `O(N)`, predict what `b` should be for another test case and compare
+
+The graph in the spread sheetshows whether the algorithm is above linear or below.
+
+If the prediction is 100%, then the `b` factor can be used to predict performance for larger `N`.
