@@ -117,7 +117,7 @@ This can be done using [this spreadsheet](https://github.com/PistonDevelopers/tu
 
 The method works as following:
 
-1. Find the coefficient in equation `O(N) = a + b * N` where `N` is number of inputs
+1. Find the coefficient in equation `f(x) = a + b * x` where `x` is an action performed repeatedly for `N` items
 2. If the algorithm is `O(N)`, predict what `b` should be for another test case and compare
 
 The graph in the spread sheetshows whether the algorithm is above linear or below.
