@@ -64,6 +64,7 @@ These are bindings to C libraries.
 These libraries can be used separately or together with the Piston ecosystem. The reason is to decouple dependencies such that the functionality in these libraries can be reused as much as possible.
 
 - [image](https://github.com/PistonDevelopers/image) - Image encoding and decoding
+- [imageproc](https://github.com/pistondevelopers/imageproc) - Image processing operations
 - [piston_collada](https://github.com/PistonDevelopers/piston_collada) - Advanced standard format for 3D
 - [wavefront_obj](https://github.com/PistonDevelopers/wavefront_obj) - Simple 3D format
 - [hematite_nbt](https://github.com/PistonDevelopers/hematite_nbt) - Minecraft's Named Binary Tag (NBT) format
@@ -134,7 +135,6 @@ These libraries uses the [Gfx](https://github.com/gfx-rs/gfx) backend agnostic g
 
 Sorted by activity.
 
-- [imageproc](https://github.com/pistondevelopers/imageproc) - Image processing operations
 - [editor](https://github.com/PistonDevelopers/editor) - Editor interface
 - [opengex](https://github.com/PistonDevelopers/opengex) - Rust library for OpenGEX format
 - [inventory](https://github.com/PistonDevelopers/inventory) - Plugin management in Rust programs
