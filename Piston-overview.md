@@ -135,11 +135,13 @@ These libraries uses the [Gfx](https://github.com/gfx-rs/gfx) backend agnostic g
 
 Sorted by activity.
 
-- [editor](https://github.com/PistonDevelopers/editor) - Editor interface
+- [truetype](https://github.com/PistonDevelopers/truetype) - Rust library for the TrueType format
 - [opengex](https://github.com/PistonDevelopers/opengex) - Rust library for OpenGEX format
+- [turbine](https://github.com/PistonDevelopers/turbine) - 3D game engine with built-in editor
+- [mix_economy](https://github.com/PistonDevelopers/mix_economy) - Mix regulate economies in MMO worlds
+- [editor](https://github.com/PistonDevelopers/editor) - Editor interface
 - [inventory](https://github.com/PistonDevelopers/inventory) - Plugin management in Rust programs
 - [mush](https://github.com/PistonDevelopers/mush) - GUI for graphs
-- [truetype](https://github.com/PistonDevelopers/truetype) - Rust library for the TrueType format
 - [gfx_window_shared](https://github.com/PistonDevelopers/gfx_window_shared) - An alternative window backend using Gfx
 - [graphics-lab](https://github.com/PistonDevelopers/graphics-lab) - Visualize and test 2D graphics
 - [axis_helper](https://github.com/PistonDevelopers/axis_helper) - A 3D axis helper
