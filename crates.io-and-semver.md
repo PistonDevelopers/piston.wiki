@@ -8,6 +8,10 @@ crates.io supports adding ownership teams.
 The PistonDevelopers team is added for all libraries that are published on crates.io.
 In addition several people are added as owners in case there is a problem.
 
+```
+cargo owner -a github:pistondevelopers:pistoncollaborator
+```
+
 ### Summary
 
 * To debug a dependency conflict, look in Cargo.lock for multiple versions of the same library.
