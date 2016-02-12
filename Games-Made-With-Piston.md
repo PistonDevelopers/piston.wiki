@@ -13,7 +13,6 @@
 * [game-of-life](https://github.com/Arcterus/game-of-life)
 * [rust-snake (as in the cell phone game)](https://github.com/Arcterus/rust-snake)
 * [hematite (a simple Minecraft)](https://github.com/PistonDevelopers/hematite) (under active development)
-* [playform (a Minecraft-*like* game)](https://github.com/bfops/playform)
 * [rustyhex (3d hex-based roguelike)](https://github.com/dpc/rustyhex)
 * [Sea Birds' Breakfast](https://github.com/bvssvni/ld31)
 * [colonize (a Dwarf Fortress-alike roguelike)](https://github.com/indiv0/colonize) (under somewhat active development)
