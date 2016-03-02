@@ -127,7 +127,7 @@ These libraries uses the [Gfx](https://github.com/gfx-rs/gfx) backend agnostic g
 
 ### Community projects
 
-- [redox](https://github.com/PistonDevelopers/redox) - Game competition website, using Rust server stack
+- [pluto](https://github.com/PistonDevelopers/pluto) - Game competition website, using Rust server stack
 - [hematite](https://github.com/PistonDevelopers/hematite) - A Minecraft client
 - [hematite_server](https://github.com/PistonDevelopers/hematite_server) - A Minecraft server
 
