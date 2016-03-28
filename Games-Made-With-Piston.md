@@ -20,3 +20,4 @@
 * [Puzzle Fighter/Swordfighting clone](https://github.com/xaviershay/rust-puzzlefighter) (under active development)
 * [cdb-rust](https://github.com/ryo33/cdb-rust)
 * [carket (ludum dare 34 entry)](http://ludumdare.com/compo/ludum-dare-34/?action=preview&uid=64428)
+* [Gomoku](https://github.com/gbersac/gomoku_42)
