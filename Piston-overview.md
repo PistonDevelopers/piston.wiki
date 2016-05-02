@@ -135,7 +135,7 @@ These libraries uses the [Gfx](https://github.com/gfx-rs/gfx) backend agnostic g
 
 Sorted by activity.
 
-- [truetype](https://github.com/PistonDevelopers/truetype) - Rust library for the TrueType format
+- [dyon](https://github.com/pistondevelopers/dyon) - A rusty dynamically typed scripting language
 - [opengex](https://github.com/PistonDevelopers/opengex) - Rust library for OpenGEX format
 - [turbine](https://github.com/PistonDevelopers/turbine) - 3D game engine with built-in editor
 - [mix_economy](https://github.com/PistonDevelopers/mix_economy) - Mix regulate economies in MMO worlds
