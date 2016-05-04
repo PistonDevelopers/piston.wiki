@@ -16,7 +16,7 @@
 * [rustyhex (3d hex-based roguelike)](https://github.com/dpc/rustyhex)
 * [Sea Birds' Breakfast](https://github.com/bvssvni/ld31)
 * [slider (A slider puzzle)](https://github.com/pierrechevalier83/slider)
-* [colonize (a Dwarf Fortress-alike roguelike)](https://github.com/indiv0/colonize) (under somewhat active development)
+* [colonize (a Dwarf Fortress-alike roguelike)](https://github.com/indiv0/colonize) (under active development)
 * [minesweeper-rs] (https://github.com/Vinatorul/minesweeper-rs)
 * [Puzzle Fighter/Swordfighting clone](https://github.com/xaviershay/rust-puzzlefighter) (under active development)
 * [cdb-rust](https://github.com/ryo33/cdb-rust)
