@@ -23,3 +23,4 @@
 * [cdb-rust](https://github.com/ryo33/cdb-rust)
 * [carket (ludum dare 34 entry)](http://ludumdare.com/compo/ludum-dare-34/?action=preview&uid=64428)
 * [Gomoku](https://github.com/gbersac/gomoku_42)
+* [La Guerra Impresionante de Condenación Final](https://github.com/joelwkall/lgidcf) 
