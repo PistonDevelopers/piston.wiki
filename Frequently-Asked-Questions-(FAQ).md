@@ -83,7 +83,7 @@ Piston does not provide libraries for this because Gfx already is back-end agnos
 ### My application crashes when running in VirtualBox on Linux, how do I fix it?
 
 VirtualBox only supports older OpenGL drivers, which conflicts with the default version V3.2 that many window-backends uses in Piston.
-To fix this error, call `.opengl(OpenGL::V3_2)` when building the window from `WindowSettings`.
+To fix this error, call `.opengl(OpenGL::V3_1)` or experiment with older versions when building the window from `WindowSettings`.
 
 ### Is Piston used in production?
 
