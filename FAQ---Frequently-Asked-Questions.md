@@ -1,0 +1,107 @@
+If your question is not here, please open up an [issue](https://github.com/PistonDevelopers/piston/issues).
+
+### Is the goal of Piston to develop a game engine similar to Unity or UnrealEngine?
+
+Unity and UnrealEngine are products sold against profit, which is different than what Piston does.
+
+Piston libraries are free, but might be part of a commercial project through various companies.
+You are free to earn money by using Piston in your products, as long as you include the license.
+Most code is licensed under MIT, but we move what we can to dual licensing between MIT and Apache 2.
+This is a permissive license combination that is popular in the Rust community.
+
+Piston is about minimizing developer costs.
+The major motivation to develop the ecosystem and reduce costs
+is to keep things modular, such that pieces of code can be reused across projects.
+
+### Why does the Piston project work on all these different ideas?
+
+To evaluate design of libraries, we need to test them in various applications.
+This is the safest route to get valid feedback.
+Often we pick something that the author is interested in,
+because enjoying to work on something is important.
+
+### Can I use Piston libraries without using a Piston window?
+
+Yes. All the libraries are designed to be used with a minimal abstraction.
+
+You need to implement the trait that is required when calling a function.
+For input events in a game loop, this trait is `GenericEvent`.
+Look at the source code in the core and in the window back-ends for how to implement it yourself.
+
+Rust allows you to:
+
+- Extend an existing struct or enum with new methods by adding a new trait
+- Implement an existing trait for a new enum or struct
+
+Since you can not do both, there is no other way than to wrap existing types into new one and then implement the traits. Piston does this for you in the window and graphics back-ends, but you can write your own if you want to.
+
+### Why do big projects have so many dependencies?
+
+Software is often more complex than it looks like on the surface.
+This is because the code must describe all the small details that the computer does.
+
+When programmers work on a project, they need to find ways to organize the code.
+The sheer amount of it requires engineering discipline, and this requirement grows with size of a project.
+
+Many projects prefer to share crates instead of rewriting similar functionality multiple times.
+When some code is reusable across projects, it gets extracted and put in its own crate.
+This crate is published on crates.io with a version number that tells Cargo how to use it.
+
+Piston has many crates, and this makes it sometimes hard to find exactly what you need.
+However, there is no alternative to this type of organization, so we learn to live with it.
+There is no other way than to help each other out when we get stuck.
+
+### What are "current objects"?
+
+The [Piston-Current](https://github.com/pistondevelopers/current) library is a tool to help productivity.
+It associates a value per type in a shadow stack that can be accessed in the same thread.
+It is used for prototyping and not recommended to use in general library design.
+
+[Dyon](https://github.com/pistondevelopers/dyon) has built-in support for current objects,
+but using names instead of types. This makes them similar to globals, but more powerful.
+
+### How fast is Piston-Graphics?
+
+For most simple games and interactive applications, Piston-Graphics should be fast enough.
+
+Piston-Graphics uses an immediate design because this is the most flexible way to program 2D.
+By default, it converts any shape into triangles which are sent to the back-end in chunks.
+
+The graphics back-end then might choose to buffer chunks to reduce draw calls.
+This speeds up rendering approximately 6x.
+
+The problem is when switching back and forth between single colored graphics and textured graphics.
+Depending on the back-end, this might lead to reduction in performance.
+To optimize, you should look up which methods you need on the `Graphics` trait and reuse the inner closure call.
+
+If the geometry does not change frequently and you need to process a lot of data,
+then you should create static buffers in the underlying graphics API, for example [Gfx](https://github.com/gfx-rs/gfx) or [Glium](https://github.com/tomaka/glium).
+This will keep the geometry in the GPU memory with shorter distance to where it is used.
+
+Piston does not provide libraries for this because Gfx already is back-end agnostic and has these features.
+
+### My application crashes when running in VirtualBox on Linux, how do I fix it?
+
+VirtualBox only supports older OpenGL drivers, which conflicts with the default version V3.2 that many window-backends uses in Piston.
+To fix this error, call `.opengl(OpenGL::V3_2)` when building the window from `WindowSettings`.
+
+### Is Piston used in production?
+
+Yes, but still at very early stage.
+
+The founder of the Piston project, Sven Nilsen, uses it in his own company [Cutout Pro](http://www.cutoutpro.com/).
+
+### How do I know upgrades will not break my code?
+
+The first non-zero number in the semver version that Cargo uses tells whether a breaking change happened.
+
+The Piston project uses a tool, [Eco](https://github.com/pistondevelopers/eco), which fetches Cargo.toml files
+directly from the web and then runs an analysis.
+It outputs a file with recommended updates.
+When this is done, the whole ecosystem should be updated and consistent.
+
+One problem some people have is that finding the right version that works with another
+can be a mentally hard problem.
+To solve this you can use Eco, and make a list of links to Cargo.toml files.
+You do not have to list all dependencies.
+Eco will then help you to stay updated.
