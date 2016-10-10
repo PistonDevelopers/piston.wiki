@@ -24,4 +24,4 @@
 * [carket (ludum dare 34 entry)](http://ludumdare.com/compo/ludum-dare-34/?action=preview&uid=64428)
 * [Gomoku](https://github.com/gbersac/gomoku_42)
 * [La Guerra Impresionante de Condenación Final](https://github.com/joelwkall/lgidcf)
-* [rust-belt](https://github.com/johnthagen/rust-belt) (Asteroids clone with original soundtrack; As of 2016-10-10 building on 1.12.0; Under active development)
+* [rust-belt](https://github.com/johnthagen/rust-belt) Asteroids clone with original soundtrack (As of 2016-10-10 building on 1.12.0; Under active development)
