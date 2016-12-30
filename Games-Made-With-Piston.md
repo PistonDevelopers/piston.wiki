@@ -1,5 +1,5 @@
 * [rust-spin-wheel](https://github.com/echochamber/rust_spin_wheel) (Building on 1.11.0)
-* [rocket](https://github.com/aochagavia/rocket) (Building on 1.1.0)
+* [rocket](https://github.com/aochagavia/rocket) (Building on 1.14.0)
 * [rust-sudoku](https://github.com/xairy/rust-sudoku) (Building on 1.4.0)
 * [snake-piston](https://github.com/xojoc/snake-piston) (Building on 1.1.0)
 * [rust-2048](https://github.com/Coeuvre/rust-2048) (Building on 1.1.0)
@@ -24,4 +24,4 @@
 * [carket (ludum dare 34 entry)](http://ludumdare.com/compo/ludum-dare-34/?action=preview&uid=64428)
 * [Gomoku](https://github.com/gbersac/gomoku_42)
 * [La Guerra Impresionante de Condenación Final](https://github.com/joelwkall/lgidcf)
-* [rust-belt](https://github.com/johnthagen/rust-belt) Asteroids clone with original soundtrack (As of 2016-10-10 building on 1.12.0; Under active development)
+* [rust-belt](https://github.com/johnthagen/rust-belt) Asteroids clone with original soundtrack (As of 2016-12-29 building on 1.14.0; Under active development)
