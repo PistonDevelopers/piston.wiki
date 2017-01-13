@@ -18,7 +18,7 @@ These projects demonstrate the functionality of Piston.
 
 ### The Piston core
 
-These libraries models the input, window and event loop. The core does not depend on any platform specific API. It uses a modular design to reduce effects of breaking changes. The reason is to write generic libraries that work across projects, and to make 90% of the ecosystem reusable and platform/API independent.
+These libraries model the input, window and event loop. The core does not depend on any platform specific API. It uses a modular design to reduce effects of breaking changes. The reason is to write generic libraries that work across projects, and to make 90% of the ecosystem reusable and platform/API independent.
 
 - [pistoncore-input](https://github.com/PistonDevelopers/piston/tree/master/src/input)
 - [pistoncore-window](https://github.com/PistonDevelopers/piston/tree/master/src/window)
