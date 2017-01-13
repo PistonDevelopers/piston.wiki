@@ -27,7 +27,7 @@ These libraries model the input, window and event loop. The core does not depend
 
 ### Utility libraries
 
-These libraries supports the functionality and integration between other libraries. They are small and simple. The reason is to give the user free choice of higher level libraries that overlaps in functionality, but keep the integration internally in Piston.
+These libraries supports the functionality and integration between other libraries. They are small and simple. The reason is to give the user free choice of higher level libraries that overlap in functionality, but keep the integration internally in Piston.
 
 - [vecmath](https://github.com/PistonDevelopers/vecmath)
 - [quaternion](https://github.com/pistondevelopers/quaternion)
