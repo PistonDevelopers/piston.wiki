@@ -55,6 +55,7 @@ These libraries supports the functionality and integration between other librari
 
 These are bindings to C libraries.
 
+- [glfw-rs](https://github.com/pistondevelopers/glfw-rs) - GLFW3 bindings and idiomatic wrapper for Rust.
 - [freetype-rs](https://github.com/PistonDevelopers/freetype-rs) - Safe wrappers for FreeType fonts
 - [freetype-sys](https://github.com/PistonDevelopers/freetype-sys) - Low level wrappers for FreeType fonts
 - [physfs-rs](https://github.com/PistonDevelopers/physfs-rs) - PhysFS bindings
