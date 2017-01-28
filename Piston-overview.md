@@ -69,7 +69,7 @@ These libraries can be used separately or together with the Piston ecosystem. Th
 - [wavefront_obj](https://github.com/PistonDevelopers/wavefront_obj) - Simple 3D format
 - [hematite_nbt](https://github.com/PistonDevelopers/hematite_nbt) - Minecraft's Named Binary Tag (NBT) format
 - [piston_meta](https://github.com/PistonDevelopers/meta) - Meta parsing for domain specific text formats
-- [asset_store](https://github.com/PistonDevelopers/asset_store) - Unified method of loading asssets
+- [dyon](https://github.com/pistondevelopers/dyon) - A rusty dynamically typed scripting language
 
 ### Image formats & processing
 
@@ -135,7 +135,6 @@ These libraries uses the [Gfx](https://github.com/gfx-rs/gfx) backend agnostic g
 
 Sorted by activity.
 
-- [dyon](https://github.com/pistondevelopers/dyon) - A rusty dynamically typed scripting language
 - [mix_economy](https://github.com/PistonDevelopers/mix_economy) - Mix regulate economies in MMO worlds
 - [opengex](https://github.com/PistonDevelopers/opengex) - Rust library for OpenGEX format
 - [turbine](https://github.com/PistonDevelopers/turbine) - 3D game engine with built-in editor
