@@ -50,6 +50,7 @@ These libraries supports the functionality and integration between other librari
 - [find_folder](https://github.com/PistonDevelopers/find_folder) - Find a folder from current directory
 - [array](https://github.com/PistonDevelopers/array) - Convenience methods for working with arrays
 - [piston-shaders](https://github.com/pistondevelopers/shaders) - Repository for GPU shaders
+- [piston-history_tree](https://github.com/PistonDevelopers/history_tree) - A persistent history tree for undo/redo
 
 ### Bindings
 
