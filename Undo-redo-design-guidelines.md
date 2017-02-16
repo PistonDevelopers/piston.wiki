@@ -5,11 +5,11 @@ Instead, you should call a method to display the selected item e.g. `control.nav
 
 Examples of views:
 
+- Camera view
 - Selected animation frame(s)
 - Selected layer(s)
 - Selected object
 - Selected key frame(s)
-- Camera view
 - Selected line(s) when editing text
 
 These 3 points are required for good user experience:
