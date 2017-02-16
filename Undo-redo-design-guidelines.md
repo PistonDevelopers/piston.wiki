@@ -64,7 +64,7 @@ but mutate the current application view.
 ```
 
 ```
-       / when making changes, the view before making a change is stored in history
+      / when making changes, the view before making a change is stored in history
      /          / the view after making the change becomes current view
     v          v
 |A|B|G()      (|)
