@@ -16,7 +16,7 @@ These 3 points are required for good user experience:
 
 1. User must be able to see changes when using undo/redo by changing application view.
 2. Changing application view only should not change history, as long the user does not make any changes.
-3. When redoing to the last perform action, application view should be restored to the last one seen before undoing.
+3. When redoing to the last performed action, application view should be restored to the last one seen before undoing.
 
 Here is an illustration of what it is like:
 
