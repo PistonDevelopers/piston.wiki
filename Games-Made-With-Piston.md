@@ -25,3 +25,4 @@
 * [Gomoku](https://github.com/gbersac/gomoku_42)
 * [La Guerra Impresionante de Condenación Final](https://github.com/joelwkall/lgidcf)
 * [rust-belt](https://github.com/johnthagen/rust-belt) Asteroids clone with original soundtrack (As of 2016-12-29 building on 1.14.0; Under active development)
+* [Box crash](https://github.com/juchiast/boxcrash) A 3D drive-and-shoot game (Building on 1.15.1)
