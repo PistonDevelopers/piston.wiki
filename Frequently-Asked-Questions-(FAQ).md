@@ -105,3 +105,46 @@ can be a mentally hard problem.
 To solve this you can use Eco, and make a list of links to Cargo.toml files.
 You do not have to list all dependencies.
 Eco will then help you to stay updated.
+
+### What is the idiomatic way of organizing code?
+
+The default pattern for Piston is the model/view/controller pattern:
+
+- A model is simply some data structure, database etc.
+- A view is how something is rendered
+- A controller stores the state, transforms input events into other events or actions, or deals with application logic in general.
+
+Currently, there is no traits defined for this abstraction, it is simply a way of splitting up code into reusable parts.
+
+Two simple examples of this pattern is [timer_controller](https://github.com/PistonDevelopers/timer_controller) and [button_controller](https://github.com/pistondevelopers/button_controller). More libraries will come, but you can take a look [here](https://github.com/PistonDevelopers/piston/wiki/Piston-overview) for an updated overview.
+
+This code is reusable for any model or view, but it is also more work to set up. You might want to use a tailored API for your use cases, e.g. [Conrod](https://github.com/PistonDevelopers/conrod/) for UI. This is why Piston uses a modular design with a small core, so the code that is reused for particular projects, e.g. editors, can be worked on in parallel with other projects.
+
+What we mean by "idiomatic" code is that this pattern does work and has a predictable maintenance cost for large projects. It is not meant to mean that you can't do any better or that everyone should program this way. The great thing about Rust is that it allows a wide style of designs, e.g. functional APIs, stream processing etc. You should not think that one particular flavor is superior to another, but learn different techniques and figure out the trade-offs. You know best what works for you! :smile:
+
+### What is the idiomatic way of handling events?
+
+Piston uses event traits with the `input::GenericEvent` trait.
+This is to reduce breaking APIs and let controllers work with custom defined event types.
+
+Generic controller libraries depend on the core input library directly, to avoid breaking
+changes when the `window` and `event_loop` core libraries change.
+
+If you are writing a generic controller library, do the following steps:
+
+1. Add [pistoncore-input](https://crates.io/crates/pistoncore-input) to Cargo.toml
+2. Add `extern crate input;` at the top of your library.
+3. Add `use input::GenericEvent;` to import the generic event trait.
+4. Use a signature `fn event<E: GenericEvent>(&mut self, e: &E, ...)`
+5. Import the event traits that are needed, e.g. `use input::RenderEvent;`
+6. Use the style `if let Some(args) = e.render_args() { ... }` or `e.render(|args| { ... });`
+
+Do not handle the enum variant directly, but use event traits.
+This allows your code to be upgraded more easily.
+
+In generic application code, you do the same steps but with the [piston](https://crates.io/crates/piston) crate.
+The `input` crate is reexported under `piston::input`.
+Write `use piston::input::GenericEvent;` instead of `use input::GenericEvent;`.
+
+If you are only creating a demo or an example, you can use the [piston_window](https://crates.io/crates/piston_window) crate.
+This library reexports all event traits directly under `piston_window`, so you write `use piston_window::*;`.
