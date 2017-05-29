@@ -1,5 +1,5 @@
 * [rust-spin-wheel](https://github.com/echochamber/rust_spin_wheel) (Building on 1.11.0)
-* [rocket](https://github.com/aochagavia/rocket) (Building on 1.14.0)
+* [rocket](https://github.com/aochagavia/rocket) (Building on 1.17.0)
 * [rust-sudoku](https://github.com/xairy/rust-sudoku) (Building on 1.4.0)
 * [snake-piston](https://github.com/xojoc/snake-piston) (Building on 1.1.0)
 * [rust-2048](https://github.com/Coeuvre/rust-2048) (Building on 1.1.0)
