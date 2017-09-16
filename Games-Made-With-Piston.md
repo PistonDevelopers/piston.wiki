@@ -27,3 +27,4 @@
 * [rust-belt](https://github.com/johnthagen/rust-belt) Asteroids clone with original music and sound effects (As of 2017-06-29 building on 1.17.0; Under active development)
 * [Box crash](https://github.com/juchiast/boxcrash) A 3D drive-and-shoot game (Building on 1.15.1)
 * [Hit and Run](https://github.com/lhernandezcruz/hit_n_run) A simple shooter game. (As of 2017-4-25 building on 1.16.0; Under active development)
+*[Snake (A minimal snake - clone)](https://github.com/TBeihammer/Snake) Building on 1.19.0
