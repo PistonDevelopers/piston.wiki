@@ -18,7 +18,7 @@
 * [Sea Birds' Breakfast](https://github.com/bvssvni/ld31)
 * [slider (A slider puzzle)](https://github.com/pierrechevalier83/slider)
 * [colonize (a Dwarf Fortress-alike roguelike)](https://github.com/indiv0/colonize) (under active development as of May 4, 2016)
-* [minesweeper-rs] (https://github.com/Vinatorul/minesweeper-rs)
+* [minesweeper-rs](https://github.com/Vinatorul/minesweeper-rs)
 * [Puzzle Fighter/Swordfighting clone](https://github.com/xaviershay/rust-puzzlefighter) (under active development)
 * [cdb-rust](https://github.com/ryo33/cdb-rust)
 * [carket (ludum dare 34 entry)](http://ludumdare.com/compo/ludum-dare-34/?action=preview&uid=64428)
