@@ -1,5 +1,14 @@
 If your question is not here, please open up an [issue](https://github.com/PistonDevelopers/piston/issues).
 
+### Is Piston cross platform?
+
+Yes. Piston uses backend-agnostic design and supports multiple cross platform APIs:
+
+- [Glutin](https://github.com/pistondevelopers/glutin_window)
+- [SDL2](https://github.com/pistondevelopers/sdl2_window)
+- [GLFW](https://github.com/pistondevelopers/glfw_window)
+- [Winit](https://github.com/pistondevelopers/winit_window)
+
 ### Is the goal of Piston to develop a game engine similar to Unity or UnrealEngine?
 
 Unity and UnrealEngine are products sold against profit, which is different than what Piston does.
