@@ -79,6 +79,7 @@ These libraries can be used separately or together with the Piston ecosystem. Th
 - [image](https://github.com/PistonDevelopers/image) - Collects encoders and decoders
 - [gif](https://github.com/PistonDevelopers/image-gif) - GIF encoder and decoder
 - [png](https://github.com/PistonDevelopers/image-png) - PNG decoder
+- [tiff](https://github.com/pistondevelopers/image-tiff) - TIFF encoder and decoder
 - [color_quant](https://github.com/PistonDevelopers/color_quant) - Color quantization
 
 ### Backends
