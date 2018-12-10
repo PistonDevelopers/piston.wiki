@@ -4,6 +4,7 @@
 * [rust-2048](https://github.com/Coeuvre/rust-2048) (Building on 1.1.0)
 * [rust-lightsout](https://github.com/imbaczek/rust-lightsout)
 * [rust-pong](https://github.com/Coeuvre/rust-pong)
+* [tetris-demo](https://github.com/da-x/tetris-demo) (A small Tetris clone to demo Rust in under 500 lines of code)
 * [pong-rs](https://github.com/justinsacbibit/pong-rs) (Building on 1.1.0)
 * [rust-snake or "Sea Snake Escape"](https://github.com/bvssvni/rust-snake)
 * [rusty-tetris](https://github.com/bachm/rusty-tetris) (as of 2016-06-11 does not have a `Cargo.toml` file)
