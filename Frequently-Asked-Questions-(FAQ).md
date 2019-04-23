@@ -71,6 +71,15 @@ but using names instead of types. This makes them similar to globals, but more p
 
 ### How fast is Piston-Graphics?
 
+The following steps can reduce CPU usage significantly:
+
+1. Change event loop settings (e.g. enable [lazy](https://docs.rs/pistoncore-event_loop/0.42.0/event_loop/trait.EventLoop.html#method.lazy) mode for GUI)
+2. Set triangulation [resolution](https://docs.rs/piston2d-graphics/0.30.0/graphics/ellipse/struct.Ellipse.html#method.resolution) of ellipses to a lower setting
+3. Use "invalidate" regions which are only rendered when e.g. a widget changes
+
+Piston-Graphics is designed for making workarounds possible, e.g. write custom graphics backends
+that overrides default behavior. 
+
 For most simple games and interactive applications, Piston-Graphics should be fast enough.
 
 Piston-Graphics uses an immediate design because this is the most flexible way to program 2D.
