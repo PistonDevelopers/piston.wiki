@@ -154,8 +154,8 @@ If you are writing a generic controller library, do the following steps:
 2. Add `extern crate input;` at the top of your library.
 3. Add `use input::GenericEvent;` to import the generic event trait.
 4. Use a signature `fn event<E: GenericEvent>(&mut self, e: &E, ...)`
-5. Import the event traits that are needed, e.g. `use input::RenderEvent;`
-6. Use the style `if let Some(args) = e.render_args() { ... }` or `e.render(|args| { ... });`
+5. Import the event traits that are needed, e.g. `use input::UpdateEvent;`
+6. Use the style `if let Some(args) = e.update_args() { ... }` or `e.update(|args| { ... });`
 
 Do not handle the enum variant directly, but use event traits.
 This allows your code to be upgraded more easily.
