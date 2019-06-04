@@ -29,3 +29,4 @@
 * [Hit and Run](https://github.com/lhernandezcruz/hit_n_run) A simple shooter game. (As of 2017-4-25 building on 1.16.0; Under active development)
 * [Snake (A minimal snake - clone)](https://github.com/TBeihammer/Snake) (Building on 1.19.0)
 * [Astra Terra](http://christopherdumas.org/astraterra/)
+* [eight-puzzle-rs](https://github.com/Jason5Lee/eight-puzzle-rs) (An 8-puzzle game)
