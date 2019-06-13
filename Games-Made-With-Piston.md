@@ -30,3 +30,4 @@
 * [Snake (A minimal snake - clone)](https://github.com/TBeihammer/Snake) (Building on 1.19.0)
 * [Astra Terra](http://christopherdumas.org/astraterra/)
 * [eight-puzzle-rs](https://github.com/Jason5Lee/eight-puzzle-rs) (An 8-puzzle game)
+* [2D Platformer](https://github.com/sugidaffection/rs-2dplatformer-piston) (2d platformer game)
