@@ -31,3 +31,4 @@
 * [Astra Terra](http://christopherdumas.org/astraterra/)
 * [eight-puzzle-rs](https://github.com/Jason5Lee/eight-puzzle-rs) (An 8-puzzle game)
 * [2D Platformer](https://github.com/sugidaffection/rs-2dplatformer-piston) (2d platformer game)
+* [Cities & Dungeons](https://gitlab.com/humb1t/sitc_game_jam/blob/master/cities-and-dungeons/) (WIP 2d platformer game)
