@@ -196,7 +196,9 @@ use graphics::{Context, Graphics};
 use graphics::character::CharacterCache;
 
 impl MyView {
-    pub fn draw<C: CharacterCache, G: Graphics<Texture = C::Texture>>(&self, c: &Context, g: &mut G) { ... }
+    pub fn draw<C, G>>(&self, c: &Context, g: &mut G)
+        where C: CharacterCache, G: Graphics<Texture = C::Texture
+    { ... }
 }
 ```
 
