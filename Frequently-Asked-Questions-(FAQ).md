@@ -185,7 +185,7 @@ use graphics::{Context, Graphics};
 use graphics::character::CharacterCache;
 
 impl MyView {
-    pub fn draw(&self, c: &Context, g: &mut Graphics) { ... }
+    pub fn draw(&self, c: &Context, g: &mut impl Graphics) { ... }
 }
 ```
 
