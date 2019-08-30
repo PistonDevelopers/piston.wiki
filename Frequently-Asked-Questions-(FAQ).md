@@ -167,6 +167,39 @@ Write `use piston::input::GenericEvent;` instead of `use input::GenericEvent;`.
 If you are only creating a demo or an example, you can use the [piston_window](https://crates.io/crates/piston_window) crate.
 This library reexports all event traits directly under `piston_window`, so you write `use piston_window::*;`.
 
+### What is the idiomatic way of drawing 2D for generic backends?
+
+```rust
+use graphics::{Context, Graphics};
+use graphics::character::CharacterCache;
+
+impl MyView {
+    pub fn draw<G: Graphics>(&self, c: &Context, g: &mut G) { ... }
+}
+```
+
+You can also write this:
+
+```rust
+use graphics::{Context, Graphics};
+use graphics::character::CharacterCache;
+
+impl MyView {
+    pub fn draw(&self, c: &Context, g: &mut Graphics) { ... }
+}
+```
+
+If you use a character glyph cache:
+
+```rust
+use graphics::{Context, Graphics};
+use graphics::character::CharacterCache;
+
+impl MyView {
+    pub fn draw<C: CharacterCache, G: Graphics<Texture = C::Texture>>(&self, c: &Context, g: &mut G) { ... }
+}
+```
+
 ### Should I use the "piston_window" crate in libraries?
 
 No. The "piston_window" crate is intended for application level code only.
