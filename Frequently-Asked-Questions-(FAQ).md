@@ -189,18 +189,20 @@ impl MyView {
 }
 ```
 
-If you use a character glyph cache:
+When you use a character glyph cache:
 
 ```rust
 use graphics::{Context, Graphics};
 use graphics::character::CharacterCache;
 
 impl MyView {
-    pub fn draw<C, G>>(&self, c: &Context, g: &mut G)
-        where C: CharacterCache, G: Graphics<Texture = C::Texture
+    pub fn draw<C, G>(&self, c: &Context, g: &mut G)
+        where C: CharacterCache, G: Graphics<Texture = C::Texture>
     { ... }
 }
 ```
+
+This makes sure that the graphics backend accepts the texture type used by the character glyph cache;
 
 ### Should I use the "piston_window" crate in libraries?
 
