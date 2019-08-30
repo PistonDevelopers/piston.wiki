@@ -202,7 +202,7 @@ impl MyView {
 }
 ```
 
-This makes sure that the graphics backend accepts the texture type used by the character glyph cache;
+This makes sure that the graphics backend accepts the texture type used by the character glyph cache.
 
 ### Should I use the "piston_window" crate in libraries?
 
