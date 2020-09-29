@@ -33,3 +33,4 @@
 * [2D Platformer](https://github.com/sugidaffection/rs-2dplatformer-piston) (2d platformer game)
 * [Cities & Dungeons](https://gitlab.com/humb1t/sitc_game_jam/blob/master/cities-and-dungeons/) (WIP 2d platformer game)
 * [Super Mario Bros](https://github.com/sugidaffection/super-mario-bros) (Super Mario Bros; Under Development)
+* [(Snake game).rs](https://github.com/emgyrz/snake.rs) (One more snake game)
