@@ -34,3 +34,4 @@
 * [Cities & Dungeons](https://gitlab.com/humb1t/sitc_game_jam/blob/master/cities-and-dungeons/) (WIP 2d platformer game)
 * [Super Mario Bros](https://github.com/sugidaffection/super-mario-bros) (Super Mario Bros; Under Development)
 * [(Snake game).rs](https://github.com/emgyrz/snake.rs) (Another snake game)
+* [snake-game](https://github.com/AdislanSaidov/snake-game) (One more snake game)
