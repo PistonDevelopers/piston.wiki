@@ -35,3 +35,4 @@
 * [Super Mario Bros](https://github.com/sugidaffection/super-mario-bros) (Super Mario Bros; Under Development)
 * [(Snake game).rs](https://github.com/emgyrz/snake.rs) (Another snake game)
 * [snake-game](https://github.com/AdislanSaidov/snake-game) (One more snake game)
+* [Witch Project](https://github.com/mario-s/witch) (Side scroller with parallaxe; Under Development)
