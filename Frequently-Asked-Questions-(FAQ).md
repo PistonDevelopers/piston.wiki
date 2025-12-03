@@ -1,5 +1,52 @@
 If your question is not here, please open up an [issue](https://github.com/PistonDevelopers/piston/issues).
 
+### How do I stay productive with Piston?
+
+This is arguably the most important question:
+
+1. Put this in your "Cargo.toml":
+
+```
+[profile.dev.package."*"]
+opt-level = 3
+
+[profile.release.package."*"]
+opt-level = 3
+
+[profile.release]
+opt-level = 2
+```
+
+If you have some performance sensitive code, then it is recommended to put it in some library,
+such that the Rust compiler does not need to re-optimize the code after the first build.
+The stuff that you put in your top project should be things that are changing frequently.
+
+2. Use Esc as shortcut for exiting e.g. see `WindowSettings::exit_on_esc`.
+
+The time you move the mouse cursor to close your window, is usually longer than hitting Esc on the keyboard.
+
+3. Use bash command `while true; do <your_command> || break; done`.
+
+This restarts the application immediately after it closes, but stops if there is an error.
+
+4. Use the [Current](https://crates.io/crates/current) library.
+
+A lot of game logic depends on application state.
+Instead of passing application state as many arguments to functions,
+you can use this library when prototyping.
+Later, when you stabilize the codebase, you can turn application state into arguments again.
+
+5. Use the [Underscore-Args](https://crates.io/crates/underscore_args) library.
+
+Rust does not support named arguments, which can be a problem for game development to keep track of many arguments.
+This library provides a workaround that is reasonably good.
+Later on, you can wrap your arguments in structs.
+
+6. Use the [Dyon](https://crates.io/crates/dyon) library for scripting.
+
+Life is short and making games take long time.
+Use a scripting language to increase iteration cycles, while writing performance sensitive code in Rust.
+
 ### Is Piston cross platform?
 
 Yes. Piston uses backend-agnostic design and supports multiple cross platform APIs:
