@@ -47,6 +47,26 @@ Later on, you can wrap your arguments in structs.
 Life is short and making games take long time.
 Use a scripting language to increase iteration cycles, while writing performance sensitive code in Rust.
 
+### What is the difference between a game engine and a framework, and how do we measure their popularity?
+
+Most people think of a framework as a "lightweight" game engine, but here are some better definitions:
+
+- A game engine is the set of libraries you use to build a game (whatever that is e.g. loading assets and render stuff)
+- A framework is a system for integrating libraries so they work together to produce some benefit for developers
+
+The core libraries of Piston is a framework, but the ecosystem of the Piston project is a game engine.
+
+Most developers think of Rust "game engines" from the perspective of smaller projects
+and comparing them to the core libraries of Piston.
+This is a framework perspective, which is only a small part of the Piston project.
+
+In terms of total downloads and usage across the entire ecosystem that started under the same project, there is no close competitor to Piston.
+Using that metric, Piston is one of the most popular game engines in the world.
+However, this is a misleading metric, because it is due to two popular libraries: [Image](https://crates.io/crates/image) and [Freetype](https://crates.io/crates/freetype), that are both more popular than all the frameworks in Rust, including the Piston core.
+Some other libraries, such as [Wavefront-Obj](https://crates.io/crates/wavefront_obj) get also lots of downloads.
+
+With other words, the Piston game engine is most popular in Rust in terms of total downloads and usage, but the Piston framework is not as popular.
+
 ### Is Piston cross platform?
 
 Yes. Piston uses backend-agnostic design and supports multiple cross platform APIs:
