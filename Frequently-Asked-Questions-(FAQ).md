@@ -140,7 +140,7 @@ For most simple games and interactive applications, Piston-Graphics2D should be 
 Piston-Graphics2D is designed for making workarounds possible, e.g. write custom graphics backends
 that override default behavior. 
 
-Piston-Graphics uses an immediate design because this is the most flexible way to program 2D.
+Piston-Graphics2D uses an immediate design because this is the most flexible way to program 2D.
 By default, it converts any shape into triangles which are sent to the backend in chunks.
 
 The graphics backend then might choose to buffer chunks to reduce draw calls.
@@ -187,20 +187,30 @@ The project seems dead for long periods, but suddenly a lot of things happen in 
 Piston has been used in a few projects, but for most professional game developers,
 it is used during training at work to learn to write Rust code, coming from a background of e.g. C++ or C#.
 
-### How do I know upgrades will not break my code?
+### How do I know upgrades will not break my code and how do I use Semver properly?
 
-The first non-zero number in the semver version that Cargo uses tells whether a breaking change happened.
+The first non-zero number in the Semver version that Cargo uses tells whether a breaking change happened.
 
-The Piston project uses a tool, [Eco](https://github.com/pistondevelopers/eco), which fetches Cargo.toml files
+For example:
+
+- `0.0.1` breaks when changed to `0.0.2`
+- `0.1.0` breaks when changed to `0.2.0`
+- `1.0.0` breaks when changed to `2.0.0`
+
+It is a good idea to always use `x.y.z` (all 3 numbers), without any `^` or `=`.
+Semver is smarter than you think and you do not need to "help" it.
+Just use the plain 3 numbers with no trickery.
+
+The Piston project uses a tool, [Eco](https://github.com/pistondevelopers/eco), which fetches "Cargo.toml" files
 directly from the web and then runs an analysis.
 It outputs a file with recommended updates.
 When this is done, the whole ecosystem should be updated and consistent.
 
 One problem some people have is that finding the right version that works with another
 can be a mentally hard problem.
-To solve this you can use Eco, and make a list of links to Cargo.toml files.
+To solve this you can use Eco, and make a list of links to "Cargo.toml" files.
 You do not have to list all dependencies.
-Eco will then help you to stay updated.
+Eco will help you to stay updated.
 
 ### What is the idiomatic way of organizing code?
 
