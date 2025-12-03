@@ -9,9 +9,9 @@ Yes. Piston uses backend-agnostic design and supports multiple cross platform AP
 - [GLFW](https://github.com/pistondevelopers/glfw_window)
 - [Winit](https://github.com/pistondevelopers/winit_window)
 
-### Is the goal of Piston to develop a game engine similar to Unity or UnrealEngine?
+### Is the goal of Piston to develop a game engine similar to Unity or Unreal Engine?
 
-Unity and UnrealEngine are products sold against profit, which is different than what Piston does.
+Unity and Unreal Engine are products sold against profit, which is different than what Piston does.
 
 Piston libraries are free, but might be part of a commercial project through various companies.
 You are free to earn money by using Piston in your products, as long as you include the license.
@@ -33,81 +33,92 @@ because enjoying to work on something is important.
 
 Yes. All the libraries are designed to be used with a minimal abstraction.
 
-You need to implement the trait that is required when calling a function.
-For input events in a game loop, this trait is `GenericEvent`.
-Look at the source code in the core and in the window back-ends for how to implement it yourself.
-
-Rust allows you to:
-
-- Extend an existing struct or enum with new methods by adding a new trait
-- Implement an existing trait for a new enum or struct
-
-Since you can not do both, there is no other way than to wrap existing types into new one and then implement the traits. Piston does this for you in the window and graphics back-ends, but you can write your own if you want to.
-
 ### Why do big projects have so many dependencies?
 
-Software is often more complex than it looks like on the surface.
-This is because the code must describe all the small details that the computer does.
+All big projects rely on two kinds of dependencies:
 
-When programmers work on a project, they need to find ways to organize the code.
-The sheer amount of it requires engineering discipline, and this requirement grows with size of a project.
+1. Dependencies the project controls
+2. Dependencies from other projects
 
-Many projects prefer to share crates instead of rewriting similar functionality multiple times.
-When some code is reusable across projects, it gets extracted and put in its own crate.
-This crate is published on crates.io with a version number that tells Cargo how to use it.
+In the Piston project, we try to minimize the number of dependencies and maximize number of standalone libraries.
+This makes it easier to keep the ecosystem stable and updated:
 
-Piston has many crates, and this makes it sometimes hard to find exactly what you need.
-However, there is no alternative to this type of organization, so we learn to live with it.
-There is no other way than to help each other out when we get stuck.
+- Fewer dependencies for generic libraries (better quality of life for developers)
+- More dependencies for backends and for applications (some complexity is required)
+
+This design increases the number of dependencies required to make stuff run,
+but in return it provides a more stable ecosystem and less breaking changes.
 
 ### What are "current objects"?
 
-The [Piston-Current](https://github.com/pistondevelopers/current) library is a tool to help productivity.
+The [Current](https://github.com/pistondevelopers/current) library is a tool to help productivity.
 It associates a value per type in a shadow stack that can be accessed in the same thread.
 It is used for prototyping and not recommended to use in general library design.
 
 [Dyon](https://github.com/pistondevelopers/dyon) has built-in support for current objects,
 but using names instead of types. This makes them similar to globals, but more powerful.
 
-### How fast is Piston-Graphics?
+### How do I make Piston-Graphics2D faster?
 
 The following steps can reduce CPU usage significantly:
 
 1. Change event loop settings (e.g. enable [lazy](https://docs.rs/pistoncore-event_loop/0.42.0/event_loop/trait.EventLoop.html#method.lazy) mode for GUI)
-2. Set triangulation [resolution](https://docs.rs/piston2d-graphics/0.30.0/graphics/ellipse/struct.Ellipse.html#method.resolution) of ellipses to a lower setting
+2. Set triangulation [resolution](https://docs.rs/piston2d-graphics/0.45.0/graphics/ellipse/struct.Ellipse.html#method.resolution) of ellipses to a lower setting
 3. Use "invalidate" regions which are only rendered when e.g. a widget changes
 
-Piston-Graphics is designed for making workarounds possible, e.g. write custom graphics backends
-that overrides default behavior. 
+For most simple games and interactive applications, Piston-Graphics2D should be fast enough.
 
-For most simple games and interactive applications, Piston-Graphics should be fast enough.
+### What is the motivation behind the design of Piston-Graphics2D?
+
+Piston-Graphics2D is designed for making workarounds possible, e.g. write custom graphics backends
+that override default behavior. 
 
 Piston-Graphics uses an immediate design because this is the most flexible way to program 2D.
-By default, it converts any shape into triangles which are sent to the back-end in chunks.
+By default, it converts any shape into triangles which are sent to the backend in chunks.
 
-The graphics back-end then might choose to buffer chunks to reduce draw calls.
+The graphics backend then might choose to buffer chunks to reduce draw calls.
 This speeds up rendering approximately 6x.
 
-The problem is when switching back and forth between single colored graphics and textured graphics.
-Depending on the back-end, this might lead to reduction in performance.
-To optimize, you should look up which methods you need on the `Graphics` trait and reuse the inner closure call.
-
-If the geometry does not change frequently and you need to process a lot of data,
-then you should create static buffers in the underlying graphics API, for example [Gfx](https://github.com/gfx-rs/gfx) or [Glium](https://github.com/tomaka/glium).
-This will keep the geometry in the GPU memory with shorter distance to where it is used.
-
-Piston does not provide libraries for this because Gfx already is back-end agnostic and has these features.
+A problem is when switching frequently back and forth between single colored graphics and textured graphics.
+Depending on the backend, this might lead to reduction in performance.
 
 ### My application crashes when running in VirtualBox on Linux, how do I fix it?
 
-VirtualBox only supports older OpenGL drivers, which conflicts with the default version V3.2 that many window-backends uses in Piston.
+Some versions of VirtualBox only supports older OpenGL drivers, which conflicts with the default version V3.2 that many window-backends use in Piston.
 To fix this error, call `.opengl(OpenGL::V3_1)` or experiment with older versions when building the window from `WindowSettings`.
 
 ### Is Piston used in production?
 
-Yes, but still at very early stage.
+Right now, while you are reading this, you are probably using parts of Piston without knowing it.
+Most games that are sold commercially today with Rust code in it, uses parts of Piston.
 
-The founder of the Piston project, Sven Nilsen, uses it in his own company [Cutout Pro](http://www.cutoutpro.com/).
+So, the answer is yes. However, it is not the way you think.
+
+When people say "Piston" it can mean lots of different things. There is a saying:
+
+"Everybody uses some part of Piston, nobody uses all parts of Piston"
+
+In the beginning, the Piston project was 10% of the total Rust ecosystem.
+Since we were early on the stage, some libraries that started under the Piston project became very popular.
+
+For example, the [Image](https://crates.io/crates/image) library started under the Piston project
+and is used by over 1 billion people every day through popular Internet Browsers such as Chrome or Firefox.
+Most games that are being sold commercially in Rust, use this library.
+
+Piston's architecture was designed before there were good Rust libraries for windowing (e.g. [Winit](https://crates.io/crates/winit)) and graphics (e.g. [WGPU](https://crates.io/crates/wgpu)).
+However, due to Piston's modular architecture, it continues to be one of the most stable and reusable ecosystems for game developers.
+
+Most people who use the core libraries of Piston today are game developer enthusiasts and hobbyists,
+that have been using Piston for years and do not see any good reason to switch out their software stack.
+This is because the modular design makes experimentation with game engine design easier,
+allowing a great amount of creative freedom, but also keeping the ecosystem stable and requiring little maintenance.
+Once in a while, some developers switch to Piston after lacking workarounds in other game engines.
+
+For the most of the time, Piston is in a quiet "Zombie mode".
+The project seems dead for long periods, but suddenly a lot of things happen in short amount of time.
+
+Piston has been used in a few projects, but for most professional game developers,
+it is used during training at work to learn to write Rust code, coming from a background of e.g. C++ or C#.
 
 ### How do I know upgrades will not break my code?
 
